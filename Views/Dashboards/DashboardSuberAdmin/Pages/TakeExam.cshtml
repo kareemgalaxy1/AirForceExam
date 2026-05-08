@@ -1,0 +1,80 @@
+@{
+    Layout = "~/Views/Dashboards/_Layout.cshtml";
+    ViewData["Title"] = "بدء الامتحان";
+    ViewData["CSS"] = "/css/Dashboard/Pages/taskExsam.css";
+}
+
+<div class="exams-container take-exam-view" dir="rtl">
+    <div class="exams-header">
+        <div class="content">
+            <h1 class="page-title">امتحان التكتيكات الجوية</h1>
+            <p class="text-muted">يرجى الإجابة على جميع الأسئلة بعناية قبل انتهاء الوقت.</p>
+        </div>
+        <div class="header-buttons">
+            <button class="button btn-send submit-exam-btn" onclick="confirmSubmit()">تسليم الامتحان</button>
+        </div>
+    </div>
+    <div class="timer-sticky-bar glass-panel">
+        <div class="timer-info">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <span>الوقت المتبقي:</span>
+            <span id="examTimer" class="timer-clock">59:59</span>
+        </div>
+        <div class="timer-progress-wrap">
+            <div id="timerProgress" class="timer-progress-fill"></div>
+        </div>
+    </div>
+    <div class="questions-flow">
+        @for (int i = 1; i <= 10; i++)
+        {
+            <div class="question-card glass-panel" id="@i">
+                <div class="q-header">
+                    <span class="q-label">سؤال @i</span>
+                    <span class="q-score">10 درجات</span>
+                </div>
+                <div class="q-body">
+                    <p class="q-text">هذا هو نص السؤال رقم @i. هل يمكنك تحديد الخيار الصحيح الذي يمثل الإجراء القياسي في هذه الحالة؟</p>
+                    
+                    <div class="options-list">
+                        <label class="option-item">
+                            <input type="radio" name="@i" value="a">
+                            <div class="option-content">
+                                <span class="option-bullet">أ</span>
+                                <span class="option-val">الخيار الأول: تفاصيل الإجابة المقترحة أ</span>
+                            </div>
+                        </label>
+                        <label class="option-item">
+                            <input type="radio" name="@i" value="b">
+                            <div class="option-content">
+                                <span class="option-bullet">ب</span>
+                                <span class="option-val">الخيار الثاني: تفاصيل الإجابة المقترحة ب</span>
+                            </div>
+                        </label>
+                        <label class="option-item">
+                            <input type="radio" name="@i" value="c">
+                            <div class="option-content">
+                                <span class="option-bullet">ج</span>
+                                <span class="option-val">الخيار الثالث: تفاصيل الإجابة المقترحة ج</span>
+                            </div>
+                        </label>
+                        <label class="option-item">
+                            <input type="radio" name="@i" value="d">
+                            <div class="option-content">
+                                <span class="option-bullet">د</span>
+                                <span class="option-val">الخيار الرابع: تفاصيل الإجابة المقترحة د</span>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+            </div>
+        }
+        <div class="final-step-card glass-panel">
+            <div class="step-icon">🏁</div>
+            <h3>لقد أكملت جميع الأسئلة</h3>
+            <p>يمكنك مراجعة إجاباتك أو الضغط على الزر أدناه لتسليم الامتحان نهائياً.</p>
+            <button class="button btn-send btn-wide" onclick="confirmSubmit()">تسليم الامتحان الآن</button>
+        </div>
+    </div>
+</div>
+
+<script src="~/js/Dashboard/Pages/taskExsam.js" asp-append-version="true"></script>

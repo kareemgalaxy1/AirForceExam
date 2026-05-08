@@ -1,0 +1,46 @@
+<nav class="nav">
+    <div class="nav-left">
+        <img src="~/assets/Images/person.jpg" alt="" id="navProfileAvatar">
+        <div class="user-info">
+            <h3>Kareem</h3>
+            <span>Admin</span>
+        </div>
+    </div>
+
+    <div class="nav-center">
+        <form action="/" method="post">
+            <input type="text" placeholder="بحث" />
+            <svg width="30" height="30" viewBox="0 0 27 24" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="menuGrad5" x1="0" y1="0" x2="1" y2="1">
+                        <stop offset="0%" stop-color="#8B0000" />
+                        <stop offset="100%" stop-color="#ff3b3b" />
+                    </linearGradient>
+
+                    <filter id="softGlow5" x="-50%" y="-50%" width="200%" height="200%">
+                        <feGaussianBlur stdDeviation="0.6" result="blur" />
+                        <feMerge>
+                            <feMergeNode in="blur" />
+                            <feMergeNode in="SourceGraphic" />
+                        </feMerge>
+                    </filter>
+                </defs>
+                <circle cx="12" cy="11" r="4.5"
+                        fill="none"
+                        stroke="url(#menuGrad5)"
+                        stroke-width="1.5"
+                        filter="url(#softGlow5)" />
+                <line x1="15.5" y1="14.5" x2="20" y2="18"
+                      stroke="url(#menuGrad5)"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                      filter="url(#softGlow5)" />
+            </svg>
+        </form>
+    </div>
+
+    <div class="nav-right">
+        <div class="icon">🔔</div>
+        <div class="icon">⚙️</div>
+    </div>
+</nav>

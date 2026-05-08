@@ -1,0 +1,72 @@
+<div id="examAddOverlay" class="glass-overlay hidden-card" dir="rtl">
+    <div class="glass-card">
+        <h3>إضافة امتحان جديد</h3>
+        <form id="examAddForm">
+            <div class="form-group">
+                <label for="addExamName">اسم الامتحان</label>
+                <input type="text" id="addExamName" class="nav-input" placeholder="أدخل اسم الامتحان" required>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="addExamUnit">اختيار الوحدة</label>
+                    <select id="addExamUnit" class="nav-input" required>
+                        <option value="السرب 64">السرب 64</option>
+                        <option value="السرب 82">السرب 82</option>
+                        <option value="السرب 45">السرب 45</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="addExamAircraft">الطراز (المقاتلة)</label>
+                    <select id="addExamAircraft" class="nav-input" required>
+                        <option value="F-16">F-16</option>
+                        <option value="Rafale">Rafale</option>
+                        <option value="MIG-29">MIG-29</option>
+                        <option value="Apache">Apache</option>
+                        <option value="Mirage">Mirage</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="addExamTeam">اختيار الفرقة</label>
+                    <select id="addExamTeam" class="nav-input" required>
+                        <option value="الفرقة أ">الفرقة أ</option>
+                        <option value="الفرقة ب">الفرقة ب</option>
+                        <option value="الفرقة ج">الفرقة ج</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="addExamPassword">الباسورد</label>
+                    <input type="password" id="addExamPassword" class="nav-input" placeholder="أدخل الباسورد" required>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="addExamStart">وقت البدء</label>
+                    <input type="datetime-local" id="addExamStart" class="nav-input" required>
+                </div>
+                <div class="form-group">
+                    <label for="addExamEnd">وقت الانتهاء</label>
+                    <input type="datetime-local" id="addExamEnd" class="nav-input" required>
+                </div>
+            </div>
+
+            <div class="form-group" id="qbSelectionRow">
+                <label for="addExamBank">اختيار بنك الأسئلة</label>
+                <select id="addExamBank" class="nav-input">
+                    <option value="">-- بدون بنك (إضافة يدوية / رفع ملف) --</option>
+                    <option value="1">بنك أسئلة التكتيكات الجوية</option>
+                    <option value="2">بنك أسئلة المناورات المتقدمة</option>
+                    <option value="3">بنك أسئلة الملاحة الجوية</option>
+                </select>
+            </div>
+            <div class="card-actions">
+                <button type="button" class="btn btn-cancel" id="cancelAddExamBtn">إلغاء</button>
+                <button type="submit" class="btn btn-send">إضافة</button>
+            </div>
+        </form>
+    </div>
+</div>

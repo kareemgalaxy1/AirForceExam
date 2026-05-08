@@ -1,0 +1,144 @@
+@{
+    Layout = "~/Views/Dashboards/_Layout.cshtml";
+    ViewData["Title"] = "الامتحانات";
+    ViewData["CSS"] = "/css/Dashboard/Pages/exams.css";
+}
+
+<div class="exams-container" dir="rtl">
+    <div class="exams-header">
+        <div class="content">
+            <h1 class="page-title">إدارة الامتحانات</h1>
+            <p class="text-muted">عرض وتعديل معلومات الامتحانات وتخصيصها للوحدات.</p>
+        </div>
+        <div class="header-buttons">
+            <button id="openExamSettings" class="button button-secondary">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.1a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg>
+                الإعدادات
+            </button>
+            <button id="openAddExam" class="button btn-send">إضافة امتحان</button>
+        </div>
+    </div>
+
+    <div class="exams-filter-card">
+        <div class="exams-filters">
+            <div class="form-group">
+                <label for="unitFilter">اختيار الوحدة</label>
+                <select id="unitFilter" class="nav-input">
+                    <option value="">كل الوحدات</option>
+                    <option value="السرب 64">السرب 64</option>
+                    <option value="السرب 82">السرب 82</option>
+                    <option value="السرب 45">السرب 45</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="teamFilter">اختيار الفرقة</label>
+                <select id="teamFilter" class="nav-input">
+                    <option value="">كل الفرق</option>
+                    <option value="الفرقة أ">الفرقة أ</option>
+                    <option value="الفرقة ب">الفرقة ب</option>
+                    <option value="الفرقة ج">الفرقة ج</option>
+                </select>
+            </div>
+        </div>
+    </div>
+
+    <div class="exams-grid">
+
+        <div class="exam-card" data-exam-id="1" data-unit="السرب 64" data-team="الفرقة أ">
+            <div class="card-accent"></div>
+            <div class="card-body">
+                <h3 class="exam-name">امتحان التكتيكات الجوية</h3>
+                <div class="exam-details">
+                    <span class="detail-badge">السرب 64</span>
+                    <span class="detail-badge">الفرقة أ</span>
+                    <span class="detail-badge aircraft-badge">F-16</span>
+                </div>
+                <div class="card-icons">
+                    <button class="exam-action-btn take-exam-btn" title="دخول الامتحان">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+                    </button>
+                    <button class="exam-action-btn view-bank-btn" title="بنك الأسئلة" onclick="window.location.href='/Dashboard/QuestionBank'">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
+                    </button>
+                    <button class="exam-action-btn view-examinees-btn" title="الممتحنين">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                    </button>
+                    <button class="exam-action-btn edit-exam-btn" title="تعديل الامتحان">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.85 2.85 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/></svg>
+                    </button>
+                    <button class="exam-action-btn delete-exam-btn" title="حذف الامتحان">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="exam-card" data-exam-id="2" data-unit="السرب 82" data-team="الفرقة ب">
+            <div class="card-accent"></div>
+            <div class="card-body">
+                <h3 class="exam-name">اختبار الملاحة الجوية</h3>
+                <div class="exam-details">
+                    <span class="detail-badge">السرب 82</span>
+                    <span class="detail-badge">الفرقة ب</span>
+                    <span class="detail-badge aircraft-badge">Rafale</span>
+                </div>
+                <div class="card-icons">
+                    <button class="exam-action-btn take-exam-btn" title="دخول الامتحان">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+                    </button>
+                    <button class="exam-action-btn view-bank-btn" title="بنك الأسئلة" onclick="window.location.href='/Dashboard/QuestionBank'">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
+                    </button>
+                    <button class="exam-action-btn view-examinees-btn" title="الممتحنين">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                    </button>
+                    <button class="exam-action-btn edit-exam-btn" title="تعديل الامتحان">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.85 2.85 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/></svg>
+                    </button>
+                    <button class="exam-action-btn delete-exam-btn" title="حذف الامتحان">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="exam-card" data-exam-id="3" data-unit="السرب 45" data-team="الفرقة ج">
+            <div class="card-accent"></div>
+            <div class="card-body">
+                <h3 class="exam-name">امتحان قواعد الاشتباك</h3>
+                <div class="exam-details">
+                    <span class="detail-badge">السرب 45</span>
+                    <span class="detail-badge">الفرقة ج</span>
+                    <span class="detail-badge aircraft-badge">MIG-29</span>
+                </div>
+                <div class="card-icons">
+                    <button class="exam-action-btn take-exam-btn exam-unavailable" title="الامتحان غير متاح حالياً" disabled>
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                    </button>
+                    <button class="exam-action-btn view-bank-btn" title="بنك الأسئلة" onclick="window.location.href='/Dashboard/QuestionBank'">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
+                    </button>
+                    <button class="exam-action-btn view-examinees-btn" title="الممتحنين">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                    </button>
+                    <button class="exam-action-btn edit-exam-btn" title="تعديل الامتحان">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.85 2.85 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/></svg>
+                    </button>
+                    <button class="exam-action-btn delete-exam-btn" title="حذف الامتحان">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+
+<partial name="~/Views/Dashboards/DashboardSuberAdmin/Components/AddExam.cshtml" />
+<partial name="~/Views/Dashboards/DashboardSuberAdmin/Components/EditExam.cshtml" />
+<partial name="~/Views/Dashboards/DashboardSuberAdmin/Components/ExamineesViewCard.cshtml" />
+<partial name="~/Views/Dashboards/DashboardSuberAdmin/Components/ExamSettingsCard.cshtml" />
+<partial name="~/Views/Dashboards/DashboardSuberAdmin/Components/PasswordExam.cshtml" />
+
+<script src="~/js/Dashboard/Pages/exams.js" asp-append-version="true"></script>

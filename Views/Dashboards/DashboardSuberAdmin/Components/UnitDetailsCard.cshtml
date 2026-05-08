@@ -1,0 +1,132 @@
+<div id="unitViewOverlay" class="glass-overlay hidden-card" dir="rtl">
+    <div class="glass-card data-panel-card">
+
+        <div class="data-panel-header">
+            <h3 id="detailUnitNameTitle">البيانات المسحوبة</h3>
+            <div class="header-actions">
+                <button type="button" class="btn btn-secondary button btn-compact" id="clearWorkspaceBtn">مسح مساحة العمل</button>
+                <button type="button" class="btn btn-cancel panel-close-btn" id="cancelUnitDetailsBtn">✕</button>
+            </div>
+        </div>
+
+        <div class="data-panel-body">
+
+            <!-- Search Sidebar -->
+            <div class="search-panel">
+                <h4 class="panel-title">البحث والتنقيب</h4>
+                
+                <div class="multi-search-group">
+                    <div class="search-field-wrapper">
+                        <span class="field-icon">✈️</span>
+                        <input type="text" id="unitSearchInput" class="compact-input" placeholder="بحث عن وحدة..." />
+                    </div>
+                    <div class="search-field-wrapper">
+                        <span class="field-icon">👤</span>
+                        <input type="text" id="memberSearchInput" class="compact-input" placeholder="بحث عن عضو..." />
+                    </div>
+                    <div class="search-field-wrapper">
+                        <span class="field-icon">📝</span>
+                        <input type="text" id="examSearchInput" class="compact-input" placeholder="بحث عن ممتحن..." />
+                    </div>
+                </div>
+
+                <div class="current-unit-box hidden-placeholder" id="currentUnitBox">
+                    <span class="current-unit-label">الوحدة الحالية</span>
+                    <span class="current-unit-name" id="currentUnitName">—</span>
+                </div>
+
+                <div class="search-results" id="searchResultsList">
+                    <!-- Units Group -->
+                    <div class="result-group" id="groupUnits">
+                        <span class="result-group-label">الوحدات المتاحة</span>
+                        <div class="result-item unit-result" data-type="unit" data-id="1" data-name="السرب 64">
+                            <span class="result-icon">🛡️</span>
+                            <span class="result-name">السرب 64 (F-16)</span>
+                        </div>
+                        <div class="result-item unit-result" data-type="unit" data-id="2" data-name="السرب 82">
+                            <span class="result-icon">🛡️</span>
+                            <span class="result-name">السرب 82 (Rafale)</span>
+                        </div>
+                        <div class="result-item unit-result" data-type="unit" data-id="3" data-name="السرب 45">
+                            <span class="result-icon">🛡️</span>
+                            <span class="result-name">السرب 45 (MIG-29)</span>
+                        </div>
+                    </div>
+
+                    <!-- Members Group -->
+                    <div class="result-group" id="groupMembers">
+                        <span class="result-group-label">الأعضاء</span>
+                        <div class="result-item" draggable="true" data-type="member" data-id="m1"
+                             data-name="أحمد محمود" data-rank="ملازم أول" data-job="مسؤول إداري" data-unit-id="1">
+                            <span class="result-icon">👤</span>
+                            <span class="result-name">أحمد محمود</span>
+                        </div>
+                        <div class="result-item" draggable="true" data-type="member" data-id="m2"
+                             data-name="محمد سامي" data-rank="ملازم" data-job="سكرتارية" data-unit-id="1">
+                            <span class="result-icon">👤</span>
+                            <span class="result-name">محمد سامي</span>
+                        </div>
+                        <div class="result-item" draggable="true" data-type="member" data-id="m3"
+                             data-name="طارق عبدالمجيد" data-rank="مقدم" data-job="ضابط عمليات" data-unit-id="2">
+                            <span class="result-icon">👤</span>
+                            <span class="result-name">طارق عبدالمجيد</span>
+                        </div>
+                        <div class="result-item" draggable="true" data-type="member" data-id="m4"
+                             data-name="خالد ناصر" data-rank="نقيب" data-job="مشرف دورات" data-unit-id="2">
+                            <span class="result-icon">👤</span>
+                            <span class="result-name">خالد ناصر</span>
+                        </div>
+                        <div class="result-item" draggable="true" data-type="member" data-id="m5"
+                             data-name="يوسف عادل" data-rank="مقدم" data-job="متابعة ميدانية" data-unit-id="3">
+                            <span class="result-icon">👤</span>
+                            <span class="result-name">يوسف عادل</span>
+                        </div>
+                        <div class="result-item" draggable="true" data-type="member" data-id="m6"
+                             data-name="عبدالرحمن علي" data-rank="ملازم أول" data-job="إداري" data-unit-id="3">
+                            <span class="result-icon">👤</span>
+                            <span class="result-name">عبدالرحمن علي</span>
+                        </div>
+                    </div>
+
+                    <!-- Examinees Group -->
+                    <div class="result-group" id="groupExams">
+                        <span class="result-group-label">الممتحنين</span>
+                        <div class="result-item" draggable="true" data-type="examinee" data-id="e1"
+                             data-name="سعيد عمار" data-mil="54321" data-score="85%" data-unit-id="1">
+                            <span class="result-icon">📝</span>
+                            <span class="result-name">سعيد عمار</span>
+                        </div>
+                        <div class="result-item" draggable="true" data-type="examinee" data-id="e2"
+                             data-name="كريم حسن" data-mil="54322" data-score="92%" data-unit-id="1">
+                            <span class="result-icon">📝</span>
+                            <span class="result-name">كريم حسن</span>
+                        </div>
+                        <div class="result-item" draggable="true" data-type="examinee" data-id="e3"
+                             data-name="مروان سالم" data-mil="54323" data-score="78%" data-unit-id="2">
+                            <span class="result-icon">📝</span>
+                            <span class="result-name">مروان سالم</span>
+                        </div>
+                        <div class="result-item" draggable="true" data-type="examinee" data-id="e4"
+                             data-name="ياسين فؤاد" data-mil="54324" data-score="90%" data-unit-id="3">
+                            <span class="result-icon">📝</span>
+                            <span class="result-name">ياسين فؤاد</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dynamic Workspace -->
+            <div class="workspace-area">
+                <div class="workspace-scroll-container" id="workspaceContainer">
+                    <div class="workspace-empty-state" id="workspaceEmptyState">
+                        <div class="empty-state-content">
+                            <span class="empty-icon">🛡️</span>
+                            <p>قم باختيار وحدة أو شخص من القائمة الجانبية لعرض جداول البيانات والبدء في السحب والإفلات.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>

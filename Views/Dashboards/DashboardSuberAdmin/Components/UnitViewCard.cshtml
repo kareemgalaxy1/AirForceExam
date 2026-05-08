@@ -1,0 +1,91 @@
+<div id="unitViewOnlyOverlay" class="glass-overlay hidden-card" dir="rtl">
+    <div class="glass-card view-only-card">
+        <h3 id="viewUnitTitle">بيانات الوحدة</h3>
+
+        <div class="view-info-grid">
+            <div class="info-item">
+                <span class="info-label">اسم الوحدة</span>
+                <span class="info-value" id="viewUnitName">—</span>
+            </div>
+            <div class="info-item">
+                <span class="info-label">الطراز</span>
+                <span class="info-value" id="viewUnitAircraft">—</span>
+            </div>
+            <div class="info-item">
+                <span class="info-label">القاعدة</span>
+                <span class="info-value" id="viewUnitBase">—</span>
+            </div>
+        </div>
+
+        <!-- Sub-navigation for tables -->
+        <div class="pane-sub-nav" id="viewCardSubNav">
+            <button class="pane-sub-btn sub-active" data-target="viewMembers">👤 الأعضاء</button>
+            <button class="pane-sub-btn" data-target="viewExaminees">📝 الممتحنين</button>
+            <button class="pane-sub-btn" data-target="viewBand">🎺 الفرقة</button>
+        </div>
+
+        <div class="tab-pane-block block-active" id="viewMembersBlock">
+            <div class="table-section view-table-section">
+                <h4 class="table-title">المستخدمين في الوحدة</h4>
+                <div class="table-scroll-wrapper view-scroll">
+                    <table class="glass-table">
+                        <thead>
+                            <tr>
+                                <th>الاسم</th>
+                                <th>الرتبة</th>
+                                <th>نوع الوظيفة</th>
+                            </tr>
+                        </thead>
+                        <tbody id="viewUnitUsersBody">
+                            <tr><td colspan="3" class="empty-row">لا يوجد بيانات</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <div class="tab-pane-block" id="viewExamineesBlock">
+            <div class="table-section view-table-section">
+                <h4 class="table-title">الممتحنين ودرجاتهم</h4>
+                <div class="table-scroll-wrapper view-scroll">
+                    <table class="glass-table">
+                        <thead>
+                            <tr>
+                                <th>اسم الممتحن</th>
+                                <th>الرقم العسكري</th>
+                                <th>الدرجة</th>
+                            </tr>
+                        </thead>
+                        <tbody id="viewUnitExamBody">
+                            <tr><td colspan="3" class="empty-row">لا يوجد بيانات</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <div class="tab-pane-block" id="viewBandBlock">
+            <div class="table-section view-table-section">
+                <h4 class="table-title">اسم الفرقة</h4>
+                <div class="table-scroll-wrapper view-scroll">
+                    <table class="glass-table">
+                        <thead>
+                            <tr>
+                                <th>اسم الفرقة (Band Name)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td id="viewBandName" class="highlight-info">—</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <div class="card-actions">
+            <button type="button" class="btn btn-cancel" id="cancelViewOnlyBtn">إغلاق</button>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,151 @@
+is_global = true
+build_property.TargetFramework = net10.0
+build_property.TargetFrameworkIdentifier = .NETCoreApp
+build_property.TargetFrameworkVersion = v10.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = AirForceExams.Web
+build_property.RootNamespace = AirForceExams.Web
+build_property.ProjectDir = C:\Users\PC1\source\repos\AirForceExams\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 9.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\PC1\source\repos\AirForceExams
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 10.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/PC1/source/repos/AirForceExams/Views/Dashboards/DashboardSuberAdmin/Components/AddExam.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFzaGJvYXJkc1xEYXNoYm9hcmRTdWJlckFkbWluXENvbXBvbmVudHNcQWRkRXhhbS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/PC1/source/repos/AirForceExams/Views/Dashboards/DashboardSuberAdmin/Components/AddMembers.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFzaGJvYXJkc1xEYXNoYm9hcmRTdWJlckFkbWluXENvbXBvbmVudHNcQWRkTWVtYmVycy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/PC1/source/repos/AirForceExams/Views/Dashboards/DashboardSuberAdmin/Components/AddQuestions.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFzaGJvYXJkc1xEYXNoYm9hcmRTdWJlckFkbWluXENvbXBvbmVudHNcQWRkUXVlc3Rpb25zLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/PC1/source/repos/AirForceExams/Views/Dashboards/DashboardSuberAdmin/Components/AddUnit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFzaGJvYXJkc1xEYXNoYm9hcmRTdWJlckFkbWluXENvbXBvbmVudHNcQWRkVW5pdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/PC1/source/repos/AirForceExams/Views/Dashboards/DashboardSuberAdmin/Components/EditCard.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFzaGJvYXJkc1xEYXNoYm9hcmRTdWJlckFkbWluXENvbXBvbmVudHNcRWRpdENhcmQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/PC1/source/repos/AirForceExams/Views/Dashboards/DashboardSuberAdmin/Components/EditExam.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFzaGJvYXJkc1xEYXNoYm9hcmRTdWJlckFkbWluXENvbXBvbmVudHNcRWRpdEV4YW0uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/PC1/source/repos/AirForceExams/Views/Dashboards/DashboardSuberAdmin/Components/EditUnit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFzaGJvYXJkc1xEYXNoYm9hcmRTdWJlckFkbWluXENvbXBvbmVudHNcRWRpdFVuaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/PC1/source/repos/AirForceExams/Views/Dashboards/DashboardSuberAdmin/Components/ExamineesViewCard.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFzaGJvYXJkc1xEYXNoYm9hcmRTdWJlckFkbWluXENvbXBvbmVudHNcRXhhbWluZWVzVmlld0NhcmQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/PC1/source/repos/AirForceExams/Views/Dashboards/DashboardSuberAdmin/Components/ExamSettingsCard.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFzaGJvYXJkc1xEYXNoYm9hcmRTdWJlckFkbWluXENvbXBvbmVudHNcRXhhbVNldHRpbmdzQ2FyZC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/PC1/source/repos/AirForceExams/Views/Dashboards/DashboardSuberAdmin/Components/GeneralAnalysisCard.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFzaGJvYXJkc1xEYXNoYm9hcmRTdWJlckFkbWluXENvbXBvbmVudHNcR2VuZXJhbEFuYWx5c2lzQ2FyZC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/PC1/source/repos/AirForceExams/Views/Dashboards/DashboardSuberAdmin/Components/PasswordExam.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFzaGJvYXJkc1xEYXNoYm9hcmRTdWJlckFkbWluXENvbXBvbmVudHNcUGFzc3dvcmRFeGFtLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/PC1/source/repos/AirForceExams/Views/Dashboards/DashboardSuberAdmin/Components/ResultAnalysisCard.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFzaGJvYXJkc1xEYXNoYm9hcmRTdWJlckFkbWluXENvbXBvbmVudHNcUmVzdWx0QW5hbHlzaXNDYXJkLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/PC1/source/repos/AirForceExams/Views/Dashboards/DashboardSuberAdmin/Components/UnitDetailsCard.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFzaGJvYXJkc1xEYXNoYm9hcmRTdWJlckFkbWluXENvbXBvbmVudHNcVW5pdERldGFpbHNDYXJkLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/PC1/source/repos/AirForceExams/Views/Dashboards/DashboardSuberAdmin/Components/UnitViewCard.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFzaGJvYXJkc1xEYXNoYm9hcmRTdWJlckFkbWluXENvbXBvbmVudHNcVW5pdFZpZXdDYXJkLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/PC1/source/repos/AirForceExams/Views/Dashboards/DashboardSuberAdmin/Pages/Dashboard.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFzaGJvYXJkc1xEYXNoYm9hcmRTdWJlckFkbWluXFBhZ2VzXERhc2hib2FyZC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/PC1/source/repos/AirForceExams/Views/Dashboards/DashboardSuberAdmin/Pages/Exams.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFzaGJvYXJkc1xEYXNoYm9hcmRTdWJlckFkbWluXFBhZ2VzXEV4YW1zLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/PC1/source/repos/AirForceExams/Views/Dashboards/DashboardSuberAdmin/Pages/Members.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFzaGJvYXJkc1xEYXNoYm9hcmRTdWJlckFkbWluXFBhZ2VzXE1lbWJlcnMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/PC1/source/repos/AirForceExams/Views/Dashboards/DashboardSuberAdmin/Pages/Passwords.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFzaGJvYXJkc1xEYXNoYm9hcmRTdWJlckFkbWluXFBhZ2VzXFBhc3N3b3Jkcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/PC1/source/repos/AirForceExams/Views/Dashboards/DashboardSuberAdmin/Pages/Profile.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFzaGJvYXJkc1xEYXNoYm9hcmRTdWJlckFkbWluXFBhZ2VzXFByb2ZpbGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/PC1/source/repos/AirForceExams/Views/Dashboards/DashboardSuberAdmin/Pages/QuestionBank.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFzaGJvYXJkc1xEYXNoYm9hcmRTdWJlckFkbWluXFBhZ2VzXFF1ZXN0aW9uQmFuay5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/PC1/source/repos/AirForceExams/Views/Dashboards/DashboardSuberAdmin/Pages/Requests.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFzaGJvYXJkc1xEYXNoYm9hcmRTdWJlckFkbWluXFBhZ2VzXFJlcXVlc3RzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/PC1/source/repos/AirForceExams/Views/Dashboards/DashboardSuberAdmin/Pages/ResultsAnalysis.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFzaGJvYXJkc1xEYXNoYm9hcmRTdWJlckFkbWluXFBhZ2VzXFJlc3VsdHNBbmFseXNpcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/PC1/source/repos/AirForceExams/Views/Dashboards/DashboardSuberAdmin/Pages/Settings.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFzaGJvYXJkc1xEYXNoYm9hcmRTdWJlckFkbWluXFBhZ2VzXFNldHRpbmdzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/PC1/source/repos/AirForceExams/Views/Dashboards/DashboardSuberAdmin/Pages/TakeExam.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFzaGJvYXJkc1xEYXNoYm9hcmRTdWJlckFkbWluXFBhZ2VzXFRha2VFeGFtLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/PC1/source/repos/AirForceExams/Views/Dashboards/DashboardSuberAdmin/Pages/Units.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFzaGJvYXJkc1xEYXNoYm9hcmRTdWJlckFkbWluXFBhZ2VzXFVuaXRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/PC1/source/repos/AirForceExams/Views/Dashboards/DashboardSuberAdmin/Shared/_Nav.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFzaGJvYXJkc1xEYXNoYm9hcmRTdWJlckFkbWluXFNoYXJlZFxfTmF2LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/PC1/source/repos/AirForceExams/Views/Dashboards/DashboardSuberAdmin/Shared/_SideBar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFzaGJvYXJkc1xEYXNoYm9hcmRTdWJlckFkbWluXFNoYXJlZFxfU2lkZUJhci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/PC1/source/repos/AirForceExams/Views/Dashboards/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFzaGJvYXJkc1xfTGF5b3V0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/PC1/source/repos/AirForceExams/Views/Login/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTG9naW5cTG9naW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/PC1/source/repos/AirForceExams/Views/_LayoutLogin.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX0xheW91dExvZ2luLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/PC1/source/repos/AirForceExams/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/PC1/source/repos/AirForceExams/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 

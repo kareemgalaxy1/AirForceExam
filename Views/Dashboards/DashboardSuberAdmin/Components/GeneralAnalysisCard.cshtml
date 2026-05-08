@@ -1,0 +1,76 @@
+<div id="generalAnalysisOverlay" class="glass-overlay hidden-card" dir="rtl">
+    <div class="glass-card analysis-card">
+        <div class="card-header-with-close">
+            <div class="header-title">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.21 15.89A10 10 0 1 1 8 2.83"/><path d="M22 12A10 10 0 0 0 12 2v10z"/></svg>
+                <h3>إحصائيات الأداء العام</h3>
+            </div>
+            <button class="close-modal-btn" id="closeGeneralAnalysisBtn">&times;</button>
+        </div>
+
+        <div class="analysis-content">
+            <div class="circular-stats-section">
+                <div class="circular-progress-wrapper">
+                    <div class="progress-circuit-premium">
+                        <svg viewBox="0 0 110 110">
+                            <circle class="progress-bg" cx="55" cy="55" r="50"></circle>
+                            <circle class="progress-bar-premium" cx="55" cy="55" r="50" style="stroke-dashoffset: 78.5;"></circle> <!-- 75% -->
+                        </svg>
+                        <div class="progress-value-premium">
+                            <span class="val">75</span>
+                            <span class="unit">%</span>
+                        </div>
+                    </div>
+                    <span class="progress-label-premium">متوسط نجاح الدفعة</span>
+                </div>
+            </div>
+
+            <div class="analysis-grid">
+                <div class="analysis-group">
+                    <div class="group-header">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                        <h4>توزيع الدرجات</h4>
+                    </div>
+                    <div class="status-items-list">
+                        <div class="status-item-premium">
+                            <span class="label">الطلاب الناجحين</span>
+                            <span class="value pass">145</span>
+                        </div>
+                        <div class="status-item-premium">
+                            <span class="label">الطلاب المتعثرين</span>
+                            <span class="value fail">42</span>
+                        </div>
+                        <div class="status-item-premium highlight">
+                            <span class="label">إجمالي الاختبارات</span>
+                            <span class="value">187</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="analysis-group">
+                    <div class="group-header">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+                        <h4>تحليل الوحدات</h4>
+                    </div>
+                    <div class="status-items-list">
+                        <div class="status-item-premium">
+                            <span class="label">السرب 64 (أعلى أداء)</span>
+                            <span class="value perc-high">92%</span>
+                        </div>
+                        <div class="status-item-premium">
+                            <span class="label">السرب 82</span>
+                            <span class="value perc-mid">68%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card-actions-premium">
+            <button type="button" class="btn-premium print-btn" id="printReportBtn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+                طباعة التقرير
+            </button>
+        </div>
+    </div>
+</div>

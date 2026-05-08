@@ -1,0 +1,133 @@
+<div id="examineesViewOverlay" class="glass-overlay hidden-card" dir="rtl">
+    <div class="glass-card examinees-view-card">
+        <div class="card-header">
+            <h3>قائمة الممتحنين - <span id="examineesExamName"></span></h3>
+            <button type="button" class="btn-close-overlay" id="closeExamineesBtn">✕</button>
+        </div>
+        
+        <div class="card-content">
+            <div class="table-container">
+                <table class="glass-table">
+                    <thead>
+                        <tr>
+                            <th>الاسم</th>
+                            <th>الرقم العسكري</th>
+                            <th>الرتبة</th>
+                            <th>الوحدة</th>
+                            <th>الدرجة</th>
+                            <th>الحالة</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>أحمد محمد علي</td>
+                            <td>12345678</td>
+                            <td>ملازم أول</td>
+                            <td>السرب 64</td>
+                            <td>95%</td>
+                            <td><span class="status-badge status-pass">ناجح</span></td>
+                        </tr>
+                        <tr>
+                            <td>محمود إبراهيم سعد</td>
+                            <td>87654321</td>
+                            <td>ملازم</td>
+                            <td>السرب 64</td>
+                            <td>88%</td>
+                            <td><span class="status-badge status-pass">ناجح</span></td>
+                        </tr>
+                        <tr>
+                            <td>ياسر جلال نصر</td>
+                            <td>11223344</td>
+                            <td>ملازم أول</td>
+                            <td>السرب 64</td>
+                            <td>45%</td>
+                            <td><span class="status-badge status-fail">راسب</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .examinees-view-card {
+        max-width: 900px;
+        width: 95%;
+        max-height: 85vh;
+        display: flex;
+        flex-direction: column;
+        padding: 2rem;
+    }
+
+    .card-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 1.5rem;
+    }
+
+    .btn-close-overlay {
+        background: rgba(255, 255, 255, 0.1);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        color: white;
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.3s ease;
+    }
+
+    .btn-close-overlay:hover {
+        background: rgba(255, 0, 0, 0.3);
+        transform: rotate(90deg);
+    }
+
+    .table-container {
+        overflow-x: auto;
+        background: rgba(255, 255, 255, 0.03);
+        border-radius: 12px;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .glass-table {
+        width: 100%;
+        border-collapse: collapse;
+        color: white;
+        text-align: right;
+    }
+
+    .glass-table th {
+        background: rgba(255, 255, 255, 0.05);
+        padding: 1rem;
+        font-weight: 600;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .glass-table td {
+        padding: 1rem;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .status-badge {
+        padding: 4px 12px;
+        border-radius: 20px;
+        font-size: 0.85rem;
+        font-weight: 500;
+    }
+
+    .status-pass {
+        background: rgba(46, 213, 115, 0.2);
+        color: #2ed573;
+        border: 1px solid rgba(46, 213, 115, 0.3);
+    }
+
+    .status-fail {
+        background: rgba(255, 71, 87, 0.2);
+        color: #ff4757;
+        border: 1px solid rgba(255, 71, 87, 0.3);
+    }
+</style>

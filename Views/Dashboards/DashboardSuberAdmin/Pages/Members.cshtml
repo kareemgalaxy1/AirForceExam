@@ -1,0 +1,286 @@
+@{
+    Layout = "~/Views/Dashboards/_Layout.cshtml";
+    ViewData["Title"] = "السادة الاعضاء";
+    ViewData["CSS"] = "/css/Dashboard/Pages/members.css";
+}
+
+<div class="members-container">
+    <div class="members-header">
+        <div class="content">
+            <h1 class="page-title">إدارة الأعضاء</h1>
+            <p class="text-muted">عرض وتعديل معلومات الأعضاء وحالة الحساب.</p>
+        </div>
+        <button id="openAddMember" class="button">إضافة عضو</button>
+    </div>
+    <div class="members-filter-card">
+        <div class="members-filters">
+            <div class="form-group search-group">
+                <label for="memberSearch">بحث عن عضو</label>
+                <input id="memberSearch" type="text" class="nav-input" placeholder="ابحث بالاسم أو الرقم العسكري..." />
+            </div>
+
+            <div class="form-group filter-group">
+                <label for="alphaFilter">فلتر الحروف الأبجدية</label>
+                <select id="alphaFilter" class="nav-input">
+                    <option value="">كل الحروف</option>
+                    <option value="ا">ا</option>
+                    <option value="ب">ب</option>
+                    <option value="ت">ت</option>
+                    <option value="ث">ث</option>
+                    <option value="ج">ج</option>
+                    <option value="ح">ح</option>
+                    <option value="خ">خ</option>
+                    <option value="د">د</option>
+                    <option value="ذ">ذ</option>
+                    <option value="ر">ر</option>
+                    <option value="ز">ز</option>
+                    <option value="س">س</option>
+                    <option value="ش">ش</option>
+                    <option value="ص">ص</option>
+                    <option value="ض">ض</option>
+                    <option value="ط">ط</option>
+                    <option value="ظ">ظ</option>
+                    <option value="ع">ع</option>
+                    <option value="غ">غ</option>
+                    <option value="ف">ف</option>
+                    <option value="ق">ق</option>
+                    <option value="ك">ك</option>
+                    <option value="ل">ل</option>
+                    <option value="م">م</option>
+                    <option value="ن">ن</option>
+                    <option value="ه">ه</option>
+                    <option value="و">و</option>
+                    <option value="ي">ي</option>
+                </select>
+            </div>
+
+            <div class="form-group filter-group">
+                <label for="unitFilter">فلتر الوحدات</label>
+                <select id="unitFilter" class="nav-input">
+                    <option value="">كل الوحدات</option>
+                    <option value="القيادة">القيادة</option>
+                    <option value="الإمداد">الإمداد</option>
+                    <option value="التدريب">التدريب</option>
+                    <option value="العمليات">العمليات</option>
+                </select>
+            </div>
+        </div>
+    </div>
+    <div class="members-grid">
+        <button class="member-btn"
+                data-member-id="1"
+                data-member-name="أحمد محمود"
+                data-member-mil="12345"
+                data-member-unit="القيادة"
+                data-member-pass="12345"
+                data-member-cmdr="عقيد / محمد علي"
+                data-member-job="مسؤول إداري"
+                data-member-rank="ملازم أول"
+                data-member-status="active">
+            <span class="member-avatar"></span>
+            <span class="member-name">أحمد محمود</span>
+        </button>
+
+        <button class="member-btn"
+                data-member-id="2"
+                data-member-name="مصطفى كمال"
+                data-member-mil="12346"
+                data-member-unit="الإمداد"
+                data-member-pass="12346"
+                data-member-cmdr="عميد / أحمد حسن"
+                data-member-job="مخازن"
+                data-member-rank="نقيب"
+                data-member-status="inactive">
+            <span class="member-avatar"></span>
+            <span class="member-name">مصطفى كمال</span>
+        </button>
+
+        <button class="member-btn"
+                data-member-id="3"
+                data-member-name="إبراهيم حسن"
+                data-member-mil="12347"
+                data-member-unit="التدريب"
+                data-member-pass="12347"
+                data-member-cmdr="لواء / سامح عبدالعزيز"
+                data-member-job="مدرب"
+                data-member-rank="رائد"
+                data-member-status="active">
+            <span class="member-avatar"></span>
+            <span class="member-name">إبراهيم حسن</span>
+        </button>
+
+        <button class="member-btn"
+                data-member-id="4"
+                data-member-name="طارق عبدالمجيد"
+                data-member-mil="12348"
+                data-member-unit="العمليات"
+                data-member-pass="12348"
+                data-member-cmdr="عقيد / خالد يوسف"
+                data-member-job="ضابط عمليات"
+                data-member-rank="مقدم"
+                data-member-status="active">
+            <span class="member-avatar"></span>
+            <span class="member-name">طارق عبدالمجيد</span>
+        </button>
+
+        <button class="member-btn"
+                data-member-id="5"
+                data-member-name="محمد سامي"
+                data-member-mil="12349"
+                data-member-unit="القيادة"
+                data-member-pass="12349"
+                data-member-cmdr="لواء / أحمد نصر"
+                data-member-job="سكرتارية"
+                data-member-rank="ملازم"
+                data-member-status="active">
+            <span class="member-avatar"></span>
+            <span class="member-name">محمد سامي</span>
+        </button>
+
+        <button class="member-btn"
+                data-member-id="6"
+                data-member-name="عمر سعيد"
+                data-member-mil="12350"
+                data-member-unit="الإمداد"
+                data-member-pass="12350"
+                data-member-cmdr="عميد / محمود فؤاد"
+                data-member-job="استلام وتسليم"
+                data-member-rank="ملازم أول"
+                data-member-status="inactive">
+            <span class="member-avatar"></span>
+            <span class="member-name">عمر سعيد</span>
+        </button>
+
+        <button class="member-btn"
+                data-member-id="7"
+                data-member-name="خالد ناصر"
+                data-member-mil="12351"
+                data-member-unit="التدريب"
+                data-member-pass="12351"
+                data-member-cmdr="عقيد / ياسر حلمي"
+                data-member-job="مشرف دورات"
+                data-member-rank="نقيب"
+                data-member-status="active">
+            <span class="member-avatar"></span>
+            <span class="member-name">خالد ناصر</span>
+        </button>
+
+        <button class="member-btn"
+                data-member-id="8"
+                data-member-name="يوسف عادل"
+                data-member-mil="12352"
+                data-member-unit="العمليات"
+                data-member-pass="12352"
+                data-member-cmdr="لواء / شريف منصور"
+                data-member-job="متابعة ميدانية"
+                data-member-rank="مقدم"
+                data-member-status="active">
+            <span class="member-avatar"></span>
+            <span class="member-name">يوسف عادل</span>
+        </button>
+
+        <button class="member-btn"
+                data-member-id="9"
+                data-member-name="حسام إبراهيم"
+                data-member-mil="12353"
+                data-member-unit="القيادة"
+                data-member-pass="12353"
+                data-member-cmdr="عميد / رضا عبدالمنعم"
+                data-member-job="شؤون أفراد"
+                data-member-rank="رائد"
+                data-member-status="inactive">
+            <span class="member-avatar"></span>
+            <span class="member-name">حسام إبراهيم</span>
+        </button>
+
+        <button class="member-btn"
+                data-member-id="10"
+                data-member-name="محمود أشرف"
+                data-member-mil="12354"
+                data-member-unit="الإمداد"
+                data-member-pass="12354"
+                data-member-cmdr="عقيد / أحمد فاروق"
+                data-member-job="مدير مخزن"
+                data-member-rank="مقدم"
+                data-member-status="active">
+            <span class="member-avatar"></span>
+            <span class="member-name">محمود أشرف</span>
+        </button>
+
+        <button class="member-btn"
+                data-member-id="11"
+                data-member-name="أحمد رأفت"
+                data-member-mil="12355"
+                data-member-unit="التدريب"
+                data-member-pass="12355"
+                data-member-cmdr="لواء / تامر شوقي"
+                data-member-job="إعداد مناهج"
+                data-member-rank="نقيب"
+                data-member-status="active">
+            <span class="member-avatar"></span>
+            <span class="member-name">أحمد رأفت</span>
+        </button>
+
+        <button class="member-btn"
+                data-member-id="12"
+                data-member-name="مروان عيسى"
+                data-member-mil="12356"
+                data-member-unit="العمليات"
+                data-member-pass="12356"
+                data-member-cmdr="عقيد / سامي فؤاد"
+                data-member-job="مراقبة"
+                data-member-rank="ملازم"
+                data-member-status="inactive">
+            <span class="member-avatar"></span>
+            <span class="member-name">مروان عيسى</span>
+        </button>
+
+        <button class="member-btn"
+                data-member-id="13"
+                data-member-name="عبدالرحمن علي"
+                data-member-mil="12357"
+                data-member-unit="القيادة"
+                data-member-pass="12357"
+                data-member-cmdr="لواء / عماد توفيق"
+                data-member-job="إداري"
+                data-member-rank="ملازم أول"
+                data-member-status="active">
+            <span class="member-avatar"></span>
+            <span class="member-name">عبدالرحمن علي</span>
+        </button>
+
+        <button class="member-btn"
+                data-member-id="14"
+                data-member-name="سيف الدين كريم"
+                data-member-mil="12358"
+                data-member-unit="الإمداد"
+                data-member-pass="12358"
+                data-member-cmdr="عميد / هاني مصطفى"
+                data-member-job="تموين"
+                data-member-rank="رائد"
+                data-member-status="active">
+            <span class="member-avatar"></span>
+            <span class="member-name">سيف الدين كريم</span>
+        </button>
+
+        <button class="member-btn"
+                data-member-id="15"
+                data-member-name="زياد شريف"
+                data-member-mil="12359"
+                data-member-unit="التدريب"
+                data-member-pass="12359"
+                data-member-cmdr="عقيد / محمد جابر"
+                data-member-job="تقييم أداء"
+                data-member-rank="نقيب"
+                data-member-status="inactive">
+            <span class="member-avatar"></span>
+            <span class="member-name">زياد شريف</span>
+        </button>
+    </div>
+</div>
+
+<partial name="~/Views/Dashboards/DashboardSuberAdmin/Components/EditCard.cshtml" />
+
+<partial name="~/Views/Dashboards/DashboardSuberAdmin/Components/AddMembers.cshtml" />
+
+<script src="~/js/Dashboard/Pages/members.js" asp-append-version="true"></script>

@@ -1,0 +1,142 @@
+@{
+    Layout = "~/Views/Dashboards/_Layout.cshtml";
+    ViewData["Title"] = "الوحدات";
+    ViewData["CSS"] = "/css/Dashboard/Pages/units.css";
+}
+
+<div class="units-container">
+    <div class="units-header">
+        <div class="content">
+            <h1 class="page-title">إدارة الوحدات</h1>
+            <p class="text-muted">عرض وتعديل معلومات الوحدات والمقاتلات.</p>
+        </div>
+        <div class="header-buttons">
+            <button id="openDataPanel" class="button button-secondary">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                البيانات
+            </button>
+            <button id="openAddUnit" class="button">إضافة وحدة</button>
+        </div>
+    </div>
+
+    <div class="units-filter-card">
+        <div class="units-filters">
+            <div class="form-group search-group">
+                <label for="unitSearch">بحث عن وحدة</label>
+                <input id="unitSearch" type="text" class="nav-input" placeholder="ابحث باسم الوحدة أو الطراز..." />
+            </div>
+
+            <div class="form-group filter-group">
+                <label for="aircraftFilter">فلتر الطراز</label>
+                <select id="aircraftFilter" class="nav-input">
+                    <option value="">كل الطرازات</option>
+                    <option value="F-16">F-16</option>
+                    <option value="Rafale">Rafale</option>
+                    <option value="MIG-29">MIG-29</option>
+                    <option value="Apache">Apache</option>
+                </select>
+            </div>
+        </div>
+    </div>
+
+    <div class="units-grid">
+        <div class="unit-card"
+             data-unit-id="1"
+             data-unit-name="السرب 64"
+             data-aircraft="F-16"
+             data-base="قاعدة غرب القاهرة"
+             data-password="pass64">
+            <div class="card-accent f16"></div>
+            <div class="card-body">
+                <div class="aircraft-badge">
+                    <svg class="aircraft-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M17.8 19.2L16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-1 .2-1.1.7l-.5 2.5 5.5 3.3-3.6 3.6-2.5-.5-.8.8 2.2 3.1 3.1 2.2.8-.8-.5-2.5 3.6-3.6 3.3 5.5 2.5-.5.7-1z"></path>
+                    </svg>
+                    <span class="aircraft-model">F-16</span>
+                </div>
+                <h3 class="unit-name">السرب 64</h3>
+                <p class="unit-base text-muted">قاعدة غرب القاهرة</p>
+                <div class="card-buttons">
+                    <button class="unit-edit-btn" title="تعديل الوحدة">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.85 2.85 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/></svg>
+                        تعديل
+                    </button>
+                    <button class="unit-view-btn" title="عرض الوحدة">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                        عرض الوحدة
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="unit-card"
+             data-unit-id="2"
+             data-unit-name="السرب 82"
+             data-aircraft="Rafale"
+             data-base="قاعدة طنطا"
+             data-password="pass82">
+            <div class="card-accent rafale"></div>
+            <div class="card-body">
+                <div class="aircraft-badge">
+                    <svg class="aircraft-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M17.8 19.2L16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-1 .2-1.1.7l-.5 2.5 5.5 3.3-3.6 3.6-2.5-.5-.8.8 2.2 3.1 3.1 2.2.8-.8-.5-2.5 3.6-3.6 3.3 5.5 2.5-.5.7-1z"></path>
+                    </svg>
+                    <span class="aircraft-model">Rafale</span>
+                </div>
+                <h3 class="unit-name">السرب 82</h3>
+                <p class="unit-base text-muted">قاعدة طنطا</p>
+                <div class="card-buttons">
+                    <button class="unit-edit-btn" title="تعديل الوحدة">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.85 2.85 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/></svg>
+                        تعديل
+                    </button>
+                    <button class="unit-view-btn" title="عرض الوحدة">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                        عرض الوحدة
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="unit-card"
+             data-unit-id="3"
+             data-unit-name="السرب 45"
+             data-aircraft="MIG-29"
+             data-base="قاعدة مرسى مطروح"
+             data-password="pass45">
+            <div class="card-accent mig"></div>
+            <div class="card-body">
+                <div class="aircraft-badge">
+                    <svg class="aircraft-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M17.8 19.2L16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-1 .2-1.1.7l-.5 2.5 5.5 3.3-3.6 3.6-2.5-.5-.8.8 2.2 3.1 3.1 2.2.8-.8-.5-2.5 3.6-3.6 3.3 5.5 2.5-.5.7-1z"></path>
+                    </svg>
+                    <span class="aircraft-model">MIG-29</span>
+                </div>
+                <h3 class="unit-name">السرب 45</h3>
+                <p class="unit-base text-muted">قاعدة مرسى مطروح</p>
+                <div class="card-buttons">
+                    <button class="unit-edit-btn" title="تعديل الوحدة">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.85 2.85 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/></svg>
+                        تعديل
+                    </button>
+                    <button class="unit-view-btn" title="عرض الوحدة">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                        عرض الوحدة
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Edit Unit -->
+<partial name="~/Views/Dashboards/DashboardSuberAdmin/Components/EditUnit.cshtml" />
+
+<!-- Data Panel -->
+<partial name="~/Views/Dashboards/DashboardSuberAdmin/Components/UnitDetailsCard.cshtml" />
+
+<!-- Unit View -->
+<partial name="~/Views/Dashboards/DashboardSuberAdmin/Components/UnitViewCard.cshtml" />
+
+<!-- Add Unit -->
+<partial name="~/Views/Dashboards/DashboardSuberAdmin/Components/AddUnit.cshtml" />
+
+<script src="~/js/Dashboard/Pages/units.js" asp-append-version="true"></script>

@@ -1,0 +1,1025 @@
+.exams-container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* ---- Header ---- */
+.exams-header {
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--line);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.exams-header .page-title {
+    font-size: 1.5rem;
+    color: var(--text);
+    margin-bottom: 5px;
+}
+
+.header-buttons {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+/* ---- Shared Button Styles ---- */
+.button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 22px;
+    border-radius: 20px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: none;
+    text-decoration: none;
+}
+
+.btn-send {
+    background: linear-gradient(135deg, var(--red), var(--red-soft));
+    color: white;
+    border: none;
+    box-shadow: 0 4px 15px rgba(139, 0, 0, 0.3);
+}
+
+.btn-send:hover {
+    box-shadow: 0 6px 20px rgba(139, 0, 0, 0.5);
+    transform: translateY(-2px);
+}
+
+/* ---- Filter Card ---- */
+.exams-filter-card {
+    width: 100%;
+    padding: 18px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
+}
+
+.exams-filters {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    align-items: end;
+}
+
+@media (max-width: 900px) {
+    .exams-filters {
+        grid-template-columns: 1fr;
+    }
+}
+
+.exams-filter-card .form-group {
+    margin-bottom: 0;
+}
+
+/* ---- Form Elements ---- */
+.form-group {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-size: 0.95rem;
+    color: var(--muted);
+}
+
+.nav-input {
+    width: 100%;
+    padding: 10px 15px;
+    border-radius: 25px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    color: var(--text);
+    text-align: right;
+    outline: none;
+    transition: 0.3s;
+    font-size: 1rem;
+}
+
+.nav-input:focus {
+    border: 1px solid var(--red);
+    box-shadow: 0 0 12px rgba(139, 0, 0, 0.4);
+    background: rgba(255, 255, 255, 0.08);
+}
+
+select.nav-input {
+    appearance: none;
+    -webkit-appearance: none;
+    cursor: pointer;
+    background-image: url('data:image/svg+xml;utf8,<svg fill="%23c9c9c9" height="24" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M7 10l5 5 5-5z"/></svg>');
+    background-repeat: no-repeat;
+    background-position: left 15px center;
+}
+
+select.nav-input option {
+    background: #1a1a1a;
+    color: white;
+}
+
+.form-row {
+    display: flex;
+    gap: 15px;
+}
+
+.form-row .form-group {
+    flex: 1;
+}
+
+/* ---- Exams Grid ---- */
+.exams-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 28px;
+    padding: 10px 0;
+}
+
+/* ---- Exam Card ---- */
+.exam-card {
+    position: relative;
+    border-radius: 24px;
+    background: linear-gradient(165deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.01) 100%);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3),
+        inset 0 0 20px rgba(255, 255, 255, 0.02);
+}
+
+.exam-card:hover {
+    transform: translateY(-8px) scale(1.01);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5),
+        0 0 30px rgba(139, 0, 0, 0.2);
+    border-color: rgba(255, 59, 59, 0.5);
+    background: linear-gradient(165deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.02) 100%);
+}
+
+.exam-card .card-accent {
+    height: 4px;
+    width: 100%;
+    background: linear-gradient(90deg, #8B0000, #ff3b3b, #8B0000);
+    position: relative;
+    overflow: hidden;
+}
+
+.exam-card .card-accent::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+    animation: accentShine 3s infinite;
+}
+
+@keyframes accentShine {
+    0% {
+        left: -100%;
+    }
+
+    20% {
+        left: 100%;
+    }
+
+    100% {
+        left: 100%;
+    }
+}
+
+.exam-card .card-body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 28px 22px 20px;
+    text-align: center;
+    gap: 14px;
+}
+
+/* ---- Exam Name ---- */
+.exam-name {
+    margin: 0;
+    font-size: 1.2rem;
+    color: #fff;
+    font-weight: 700;
+    line-height: 1.4;
+    text-shadow: 0 0 12px rgba(255, 59, 59, 0.15);
+}
+
+/* ---- Detail Badges ---- */
+.exam-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+}
+
+.detail-badge {
+    padding: 6px 16px;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    color: var(--muted);
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.detail-badge:hover {
+    background: rgba(255, 255, 255, 0.08);
+    color: var(--text);
+    border-color: rgba(255, 255, 255, 0.15);
+}
+
+.detail-badge.aircraft-badge {
+    background: rgba(139, 0, 0, 0.15);
+    border: 1px solid rgba(255, 59, 59, 0.2);
+    color: #ff9393;
+    box-shadow: 0 0 10px rgba(139, 0, 0, 0.1);
+}
+
+/* ---- Card Icon Buttons ---- */
+.card-icons {
+    display: flex;
+    gap: 8px;
+    margin-top: 4px;
+    padding-top: 14px;
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+    width: 100%;
+    justify-content: center;
+}
+
+.exam-action-btn {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    color: #a0a0a0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    flex-shrink: 0;
+}
+
+.exam-action-btn:hover {
+    transform: translateY(-4px) scale(1.1);
+}
+
+/* View Question Bank - Blue */
+.view-bank-btn:hover {
+    background: rgba(30, 80, 180, 0.4);
+    border-color: rgba(60, 120, 255, 0.6);
+    color: #7ab3ff;
+    box-shadow: 0 4px 16px rgba(30, 80, 180, 0.35);
+}
+
+/* View Examinees - Teal */
+.view-examinees-btn:hover {
+    background: rgba(0, 140, 120, 0.35);
+    border-color: rgba(0, 200, 170, 0.5);
+    color: #5efadf;
+    box-shadow: 0 4px 16px rgba(0, 140, 120, 0.3);
+}
+
+/* Edit - Amber */
+.edit-exam-btn:hover {
+    background: rgba(180, 110, 0, 0.35);
+    border-color: rgba(255, 180, 0, 0.5);
+    color: #ffd060;
+    box-shadow: 0 4px 16px rgba(180, 110, 0, 0.3);
+}
+
+/* Take Exam - Green */
+.take-exam-btn:hover {
+    background: rgba(46, 213, 115, 0.35);
+    border-color: rgba(46, 213, 115, 0.5);
+    color: #2ed573;
+    box-shadow: 0 4px 16px rgba(46, 213, 115, 0.3);
+}
+
+/* Unavailable State */
+.exam-unavailable {
+    opacity: 0.5;
+    cursor: not-allowed !important;
+    background: rgba(255, 255, 255, 0.05);
+    border-color: rgba(255, 255, 255, 0.1) !important;
+    color: rgba(255, 255, 255, 0.4) !important;
+}
+
+.exam-unavailable:hover {
+    transform: none !important;
+    box-shadow: none !important;
+}
+
+/* Delete - Red */
+.delete-exam-btn:hover {
+    background: rgba(139, 0, 0, 0.4);
+    border-color: rgba(255, 59, 59, 0.6);
+    color: #ff6060;
+    box-shadow: 0 4px 16px rgba(139, 0, 0, 0.35);
+}
+
+/* =============================================
+   SHARED COMPONENTS STYLES IN public.css
+   ============================================= */
+
+/* Card for examinees - wider */
+.examinees-card {
+    max-width: 740px;
+}
+
+.btn {
+    padding: 10px 25px;
+    border-radius: 20px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: none;
+}
+
+.btn-cancel {
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--text);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    text-decoration: none;
+}
+
+.btn-cancel:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+/* ---- File Upload ---- */
+.file-upload-wrapper {
+    position: relative;
+}
+
+.file-input {
+    display: none;
+}
+
+.file-label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 14px 20px;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 2px dashed rgba(255, 255, 255, 0.12);
+    color: var(--muted);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    justify-content: center;
+    font-size: 0.95rem;
+}
+
+.file-label:hover {
+    border-color: var(--red);
+    background: rgba(139, 0, 0, 0.1);
+    color: var(--text);
+    box-shadow: 0 0 12px rgba(139, 0, 0, 0.2);
+}
+
+.file-label.has-file {
+    border-color: rgba(0, 200, 120, 0.5);
+    background: rgba(0, 140, 80, 0.1);
+    color: #5efab0;
+}
+
+/* ---- Examinees Table ---- */
+.exam-info-header {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 18px;
+}
+
+.exam-title-display {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: #ff8080;
+    background: rgba(139, 0, 0, 0.15);
+    border: 1px solid rgba(255, 59, 59, 0.25);
+    padding: 6px 20px;
+    border-radius: 20px;
+}
+
+.examinees-scroll {
+    max-height: 380px;
+    border-radius: 12px;
+    background: rgba(0, 0, 0, 0.25);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    overflow-y: auto;
+}
+
+.examinees-scroll::-webkit-scrollbar {
+    width: 4px;
+}
+
+.examinees-scroll::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.examinees-scroll::-webkit-scrollbar-thumb {
+    background: rgba(139, 0, 0, 0.5);
+    border-radius: 10px;
+}
+
+.glass-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: right;
+    color: white;
+}
+
+.glass-table th,
+.glass-table td {
+    padding: 11px 16px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+    font-size: 0.9rem;
+}
+
+.glass-table th {
+    background: rgba(255, 255, 255, 0.03);
+    color: var(--muted);
+    font-weight: 500;
+    position: sticky;
+    top: 0;
+    z-index: 2;
+}
+
+.glass-table tr:last-child td {
+    border-bottom: none;
+}
+
+.glass-table tbody tr {
+    transition: background 0.2s ease;
+}
+
+.glass-table tbody tr:hover {
+    background: rgba(255, 255, 255, 0.03);
+}
+
+.score-pass {
+    color: #5efab0;
+    font-weight: 700;
+}
+
+.score-fail {
+    color: #ff6060;
+    font-weight: 700;
+}
+
+.score-pending {
+    color: var(--muted);
+}
+
+.status-badge {
+    padding: 3px 12px;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.status-pass {
+    background: rgba(0, 180, 100, 0.2);
+    color: #5efab0;
+    border: 1px solid rgba(0, 180, 100, 0.3);
+}
+
+.status-fail {
+    background: rgba(180, 0, 0, 0.2);
+    color: #ff8080;
+    border: 1px solid rgba(180, 0, 0, 0.3);
+}
+
+.status-pending {
+    background: rgba(200, 200, 200, 0.07);
+    color: var(--muted);
+    border: 1px solid rgba(200, 200, 200, 0.1);
+}
+
+/* ---- Delete Confirm Overlay ---- */
+.confirm-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    z-index: 1100;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 0.25s ease, visibility 0s linear 0s;
+}
+
+.confirm-overlay.hidden-card {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.25s ease, visibility 0s linear 0.25s;
+}
+
+.confirm-card {
+    background: linear-gradient(135deg, rgba(35, 5, 5, 0.92), rgba(15, 15, 15, 0.97));
+    border: 1px solid rgba(255, 59, 59, 0.2);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.7), 0 0 40px rgba(139, 0, 0, 0.15);
+    border-radius: 22px;
+    padding: 36px 32px;
+    max-width: 420px;
+    width: 100%;
+    text-align: center;
+    direction: rtl;
+    transform: scale(1);
+    transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.confirm-overlay.hidden-card .confirm-card {
+    transform: scale(0.92);
+}
+
+.confirm-icon {
+    font-size: 2.8rem;
+    margin-bottom: 14px;
+}
+
+.confirm-card h4 {
+    font-size: 1.25rem;
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.confirm-card p {
+    font-size: 0.95rem;
+    color: var(--muted);
+    margin-bottom: 28px;
+    line-height: 1.6;
+}
+
+.confirm-card p span {
+    color: #ff8080;
+    font-weight: 600;
+}
+
+.confirm-actions {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+}
+
+.btn-danger {
+    background: linear-gradient(135deg, #8B0000, #c0392b);
+    color: white;
+    border: none;
+    box-shadow: 0 4px 15px rgba(139, 0, 0, 0.4);
+}
+
+.btn-danger:hover {
+    box-shadow: 0 6px 22px rgba(139, 0, 0, 0.6);
+    transform: translateY(-2px);
+}
+
+/* From Uiverse.io by boryanakrasteva */
+.checkbox-wrapper input[type="checkbox"] {
+    visibility: hidden;
+    display: none;
+}
+
+.checkbox-wrapper *,
+.checkbox-wrapper ::after,
+.checkbox-wrapper ::before {
+    box-sizing: border-box;
+    user-select: none;
+}
+
+.checkbox-wrapper {
+    position: relative;
+    display: block;
+    overflow: hidden;
+}
+
+.checkbox-wrapper .label {
+    cursor: pointer;
+}
+
+.checkbox-wrapper .check {
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    opacity: 0;
+}
+
+.checkbox-wrapper .label svg {
+    vertical-align: middle;
+}
+
+.checkbox-wrapper .path1 {
+    stroke-dasharray: 400;
+    stroke-dashoffset: 400;
+    transition: 0.5s stroke-dashoffset;
+    opacity: 1;
+}
+
+.checkbox-wrapper .check:checked+label svg g path {
+    stroke-dashoffset: 0;
+    opacity: 1;
+}
+
+.settings-card {
+    max-width: 500px;
+    width: 90%;
+    padding: 2rem;
+}
+
+.settings-content {
+    margin-top: 1.5rem;
+}
+
+.settings-group {
+    margin-bottom: 2rem;
+}
+
+.settings-group h4 {
+    color: #7ab3ff;
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 0.5rem;
+}
+
+.setting-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.03);
+    padding: 1rem;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.setting-info h5 {
+    margin: 0;
+    font-size: 1rem;
+}
+
+.setting-info p {
+    margin: 4px 0 0;
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.exam-status-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    height: 235px;
+    overflow: auto;
+}
+
+.exam-status-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.8rem 1rem;
+    background: rgba(255, 255, 255, 0.02);
+    border-radius: 8px;
+}
+
+.manual-questions-zone {
+    margin-top: 30px;
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 24px;
+    padding: 20px;
+    box-shadow: inset 0 0 30px rgba(0, 0, 0, 0.2);
+}
+
+.zone-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    gap: 20px;
+}
+
+.header-info h4 {
+    color: var(--text);
+    font-size: 1.1rem;
+    margin-bottom: 4px;
+}
+
+.header-info p {
+    color: var(--muted);
+    font-size: 0.85rem;
+}
+
+.question-type-pills {
+    display: flex;
+    gap: 10px;
+}
+
+.type-pill {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+    border-radius: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    background: rgba(255, 255, 255, 0.03);
+    color: var(--text);
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    font-size: 0.85rem;
+}
+
+
+.pill-icon {
+    width: 28px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 0.75rem;
+}
+
+/* MCQ - Blue Theme */
+    .pill-mcq:hover {
+        border-color: #3498db;
+        background: rgba(52, 152, 219, 0.1);
+        box-shadow: 0 0 15px rgba(52, 152, 219, 0.2);
+    }
+    /* T/F - Green Theme */
+    .pill-tf:hover {
+        border-color: #2ecc71;
+        background: rgba(46, 204, 113, 0.1);
+        box-shadow: 0 0 15px rgba(46, 204, 113, 0.2);
+    }
+    /* Essay - Purple Theme */
+    .pill-essay:hover {
+        border-color: #9b59b6;
+        background: rgba(155, 89, 182, 0.1);
+        box-shadow: 0 0 15px rgba(155, 89, 182, 0.2);
+    }
+
+    .type-pill:hover .pill-icon {
+        background: rgba(255, 255, 255, 0.1);
+        transform: scale(1.1);
+    }
+
+    .questions-view-container {
+        background: rgba(0, 0, 0, 0.15);
+        border-radius: 18px;
+        border: 1px solid rgba(255, 255, 255, 0.04);
+        padding: 15px;
+    }
+
+    .q-filter-bar {
+        margin-bottom: 15px;
+    }
+
+    .search-box {
+        position: relative;
+        display: flex;
+        align-items: center;
+    }
+
+        .search-box svg {
+            position: absolute;
+            right: 15px;
+            color: var(--muted);
+        }
+
+        .search-box input {
+            width: 100%;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 12px;
+            padding: 10px 40px 10px 15px;
+            color: white;
+            outline: none;
+            font-size: 0.9rem;
+            transition: 0.3s;
+        }
+
+            .search-box input:focus {
+                border-color: var(--red);
+                background: rgba(255, 255, 255, 0.05);
+            }
+
+    .questions-wrapper-scroll {
+        max-height: 380px;
+        overflow-y: auto;
+        padding-right: 10px;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+        .questions-wrapper-scroll::-webkit-scrollbar {
+            width: 4px;
+        }
+
+        .questions-wrapper-scroll::-webkit-scrollbar-thumb {
+            background: rgba(139, 0, 0, 0.4);
+            border-radius: 10px;
+        }
+
+    .empty-zone-state {
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    .state-icon {
+        font-size: 2.5rem;
+        margin-bottom: 12px;
+        filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.1));
+    }
+
+    .empty-zone-state p {
+        color: var(--text);
+        font-weight: 600;
+        margin-bottom: 4px;
+    }
+
+    .empty-zone-state span {
+        color: var(--muted);
+        font-size: 0.85rem;
+    }
+    /* Section Divider */
+    .section-divider {
+        display: flex;
+        align-items: center;
+        text-align: center;
+        margin: 25px 0;
+        color: var(--muted);
+        font-size: 0.9rem;
+    }
+
+        .section-divider::before,
+        .section-divider::after {
+            content: '';
+            flex: 1;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .section-divider span {
+            padding: 0 15px;
+        }
+    /* Question Editor Cards */
+    .question-item-editor {
+        background: linear-gradient(145deg, rgba(255, 255, 255, 0.04) 0%, rgba(255, 255, 255, 0.01) 100%);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 18px;
+        padding: 18px;
+        animation: slideInQ 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+    }
+
+    @keyframes slideInQ {
+        from {
+            opacity: 0;
+            transform: translateY(15px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .q-editor-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 15px;
+    }
+
+    .q-badge {
+        background: rgba(139, 0, 0, 0.15);
+        color: #ff8080;
+        padding: 4px 12px;
+        border-radius: 20px;
+        font-size: 0.8rem;
+        font-weight: 600;
+        border: 1px solid rgba(255, 59, 59, 0.2);
+    }
+
+    .btn-delete-q {
+        background: rgba(255, 59, 59, 0.1);
+        color: #ff5f5f;
+        border: none;
+        width: 32px;
+        height: 32px;
+        border-radius: 10px;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.2s;
+    }
+
+    .btn-add-q {
+        background: rgba(46, 213, 115, 0.1);
+        color: #2ed573;
+        border: none;
+        width: 32px;
+        height: 32px;
+        border-radius: 10px;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.2s;
+    }
+
+        .btn-add-q:hover {
+            background: #27ae60;
+            color: white;
+            transform: rotate(-10deg);
+        }
+
+    .btn-delete-q:hover {
+        background: #8b0000;
+        color: white;
+        transform: rotate(10deg);
+    }
+    /* Question Content Styles */
+    .tf-options label {
+        font-size: 0.95rem;
+        color: var(--text);
+        padding: 8px 16px;
+        background: rgba(255, 255, 255, 0.05);
+        border-radius: 12px;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        transition: 0.3s;
+    }
+
+        .tf-options label:hover {
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+    .tf-options input[type="radio"] {
+        accent-color: var(--red);
+        width: 18px;
+        height: 18px;
+    }
+
+    .mcq-option-item {
+        animation: fadeIn 0.3s ease;
+    }
+
+        .mcq-option-item input[type="radio"] {
+            accent-color: var(--red);
+            width: 20px;
+            height: 20px;
+        }
+
+    .q-footer-actions .btn {
+        border-radius: 12px;
+        font-weight: 600;
+        letter-spacing: 0.5px;
+    }
+
+    .q-footer-actions .btn-cancel:hover {
+        background: rgba(52, 152, 219, 0.2);
+        border-color: #3498db;
+        color: #3498db;
+    }
+
+    @keyframes fadeIn {
+        from {
+            opacity: 0;
+            transform: translateX(-10px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateX(0);
+        }
+    }

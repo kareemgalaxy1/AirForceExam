@@ -1,0 +1,36 @@
+<!-- Details Modal -->
+<div id="detailsOverlay" class="glass-overlay hidden-card">
+    <div class="glass-card wide-card">
+        <div class="card-header-with-close">
+            <h3>تحليل إجابات الطالب</h3>
+            <button class="close-modal-btn" onclick="closeDetails()">&times;</button>
+        </div>
+        
+        <div class="results-summary-card glass-panel">
+            <div class="summary-item">
+                <span class="summary-val count-pass" id="passedQuestions">18</span>
+                <span class="summary-label">إجابات صحيحة</span>
+            </div>
+            <div class="summary-divider"></div>
+            <div class="summary-item">
+                <span class="summary-val count-fail" id="failedQuestions">2</span>
+                <span class="summary-label">إجابات خاطئة</span>
+            </div>
+            <div class="summary-divider"></div>
+            <div class="summary-item">
+                <span class="summary-val" id="totalScore">80%</span>
+                <span class="summary-label">النتيجة النهائية</span>
+            </div>
+        </div>
+
+        <div class="incorrect-questions-section">
+            <h4>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+                مراجعة الأسئلة الخاطئة
+            </h4>
+            <div class="questions-flow" id="incorrectQuestionsFlow">
+                <!-- Question cards will be injected here -->
+            </div>
+        </div>
+    </div>
+</div>

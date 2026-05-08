@@ -1,0 +1,135 @@
+﻿@font-face {
+    font-family: "MyFont";
+    src: url("../../../assets/Cairo/Cairo-VariableFont_slnt,wght.ttf");
+}
+
+* {
+    font-family: "MyFont", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-variation-settings: "slnt" 0;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+}
+
+main {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    background-image: url("../../../assets/Images/Egyptian Rafale jets over coastal terrain.png");
+    background-position: center center;
+    background-size: cover;
+}
+
+main::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #000000b5;
+}
+
+
+.container {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    opacity: 0.7;
+    z-index: 2;
+}
+
+.login-box {
+    background: #1c1c1c;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+    width: 100%;
+    max-width: 600px;
+    text-align: center;
+    border: 2px solid #d75454;
+}
+
+.logo img {
+    width: 170px;
+    margin-bottom: 20px;
+    filter: drop-shadow(0 0 15px #fff);
+}
+
+h2 {
+    margin-bottom: 25px;
+    color: #fff;
+    font-size: 24px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    text-align: right;
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #ddd;
+}
+
+input {
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255,255,255,0.08);
+    text-align: right;
+    outline: none;
+    color: #fff;
+    font-size: 16px;
+    text-align: right;
+    transition: border-color 0.3s ease-in-out;
+}
+
+input:focus {
+    border: 1px solid #8b0000;
+    box-shadow: 0 0 12px rgba(139, 0, 0, 0.4);
+}
+
+button {
+    padding: 12px;
+    background-color: #d75454;
+    border: none;
+    margin: 10px 0px;
+    color: #fff;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease-in-out;
+}
+
+button:hover {
+    background-color: #d8a1a1;
+}
+
+a {
+    color: #f4c2c2;
+    text-decoration: none;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+p {
+    margin-top: 20px;
+    color: #ccc;
+}

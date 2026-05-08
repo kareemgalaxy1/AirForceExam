@@ -1,0 +1,125 @@
+.requests-container {
+    padding: 1rem 0;
+    animation: fadeIn 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.requests-header {
+    margin-bottom: 2.5rem;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 1.5rem;
+}
+
+.requests-header .page-title {
+    font-size: 2rem;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    background: linear-gradient(135deg, #fff 0%, var(--muted) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.requests-table-card {
+    background: linear-gradient(165deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.01) 100%) !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    border-radius: 24px !important;
+    padding: 2rem !important;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4) !important;
+    backdrop-filter: blur(15px) !important;
+}
+
+.table-responsive {
+    max-height: 700px;
+    overflow-y: auto;
+    padding-right: 10px;
+}
+
+.table-responsive::-webkit-scrollbar {
+    width: 5px;
+}
+
+.table-responsive::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.02);
+}
+
+.table-responsive::-webkit-scrollbar-thumb {
+    background: linear-gradient(to bottom, var(--red), var(--red-soft));
+    border-radius: 10px;
+}
+
+.operations-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 8px;
+}
+
+.operations-table th {
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 1.5px;
+    font-weight: 700;
+    color: var(--muted);
+    padding: 12px 20px;
+    border: none;
+    background: transparent;
+}
+
+.operations-table tbody tr {
+    background: rgba(255, 255, 255, 0.02);
+    transition: all 0.3s ease;
+}
+
+.operations-table tbody tr:hover {
+    background: rgba(255, 255, 255, 0.05);
+    transform: scale(1.002);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.operations-table td {
+    padding: 16px 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    vertical-align: middle;
+}
+
+.operations-table td:first-child {
+    border-left: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 12px 0 0 12px;
+}
+
+.operations-table td:last-child {
+    border-right: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 0 12px 12px 0;
+}
+
+.button-small {
+    padding: 8px 24px;
+    background: linear-gradient(135deg, var(--red), var(--red-soft));
+    color: white;
+    border-radius: 12px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 4px 12px rgba(139, 0, 0, 0.3);
+}
+
+.button-small:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(139, 0, 0, 0.5);
+    filter: brightness(1.1);
+}
+
+.button-small.accepted {
+    background: rgba(255, 255, 255, 0.05) !important;
+    color: var(--muted) !important;
+    border: 1px solid rgba(255, 255, 255, 0.05) !important;
+    cursor: default;
+    box-shadow: none !important;
+    transform: none !important;
+}

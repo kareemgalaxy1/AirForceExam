@@ -1,0 +1,58 @@
+<div class="glass-overlay hidden-card" id="memberEditOverlay">
+    <div class="glass-card member-edit-card">
+        <h3>تعديل بيانات العضو</h3>
+        
+        <form id="memberEditForm">
+            <input type="hidden" id="editMemberId" name="memberId" />
+            
+            <div class="form-row">
+                <div class="form-group nav-style-input">
+                    <label>الاسم</label>
+                    <input type="text" id="editMemberName" name="name" class="nav-input" placeholder="اسم العضو" autocomplete="off" />
+                </div>
+                <div class="form-group nav-style-input">
+                    <label>الرقم العسكري</label>
+                    <input type="text" id="editMemberMilNum" name="militaryNumber" class="nav-input" placeholder="الرقم العسكري" autocomplete="off" />
+                </div>
+            </div>
+
+            <div class="form-group nav-style-input">
+                <label>كلمة المرور</label>
+                <input type="password" id="editMemberPassword" name="password" class="nav-input" placeholder="كلمة المرور" autocomplete="off" />
+            </div>
+            <div class="form-row">
+                <div class="form-group nav-style-input">
+                    <label>الوحدة</label>
+                    <input type="text" id="editMemberUnit" name="unit" class="nav-input" placeholder="الوحدة" />
+                </div>
+
+                <div class="form-group nav-style-input">
+                    <label>قائد الوحدة</label>
+                    <input type="text" id="editMemberCmdr" name="unitCommander" class="nav-input" placeholder="اسم قائد الوحدة" />
+                </div>
+            </div>
+            <div class="form-group nav-style-input">
+                <label>طبيعة العمل</label>
+                <input type="text" id="editMemberJob" name="jobType" class="nav-input" placeholder="طبيعة العمل" />
+            </div>
+
+            <div class="form-group nav-style-input">
+                <label>الرتبة</label>
+                <input type="text" id="editMemberRank" name="rank" class="nav-input" placeholder="الرتبة" />
+            </div>
+
+            <div class="form-group switch-group">
+                <label>حالة الحساب (تفعيل/إلغاء تفعيل)</label>
+                <label class="switch">
+                    <input type="checkbox" id="editMemberStatus" name="status">
+                    <span class="slider round"></span>
+                </label>
+            </div>
+
+            <div class="card-actions">
+                <button type="button" class="btn btn-cancel" id="cancelEditBtn">إلغاء</button>
+                <button type="submit" class="btn btn-send">إرسال</button>
+            </div>
+        </form>
+    </div>
+</div>

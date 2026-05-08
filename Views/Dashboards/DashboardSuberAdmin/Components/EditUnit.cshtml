@@ -1,0 +1,45 @@
+<div id="unitEditOverlay" class="glass-overlay hidden-card" dir="rtl">
+    <div class="glass-card">
+        <h3>تعديل الوحدة</h3>
+        <form id="unitEditForm">
+            <input type="hidden" id="editUnitId" />
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="addUnitName">اسم الوحدة</label>
+                    <input type="text" id="addUnitName" class="nav-input" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="addUnitBase">اسم السرب</label>
+                    <input type="text" id="addUnitBase" class="nav-input" required>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="addMilitaryNumber">الرقم العسكري</label>
+                <input type="text" id="addMilitaryNumber" class="nav-input" required>
+            </div>
+
+            <div class="form-group">
+                <label for="addPassword">الباسورد</label>
+                <input type="password" id="addPassword" class="nav-input" required>
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="addUnitAircraft">الطراز (المقاتلة)</label>
+                    <select id="addUnitAircraft" class="nav-input" required>
+                        <option value="F-16">F-16</option>
+                        <option value="Rafale">Rafale</option>
+                        <option value="MIG-29">MIG-29</option>
+                        <option value="Apache">Apache</option>
+                        <option value="Mirage">Mirage</option>
+                    </select>
+                </div>
+            </div>
+            <div class="card-actions">
+                <button type="button" class="btn btn-cancel" id="cancelEditUnitBtn">إلغاء</button>
+                <button type="submit" class="btn btn-send">حفظ التغييرات</button>
+            </div>
+        </form>
+    </div>
+</div>

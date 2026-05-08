@@ -1,0 +1,125 @@
+@{
+    Layout = "~/Views/Dashboards/_Layout.cshtml";
+    ViewData["Title"] = "طلبات";
+    ViewData["CSS"] = "/css/Dashboard/Pages/requests.css";
+}
+
+<div class="requests-container" dir="rtl">
+    <div class="requests-header">
+        <div class="content">
+            <h1 class="page-title">طلبات الانضمام</h1>
+            <p class="text-muted">عرض وإدارة طلبات المستخدمين الجدد للانضمام إلى النظام.</p>
+        </div>
+    </div>
+
+    <div class="requests-table-card glass-panel">
+        <div class="table-responsive">
+            <table class="operations-table">
+                <thead>
+                    <tr>
+                        <th>الاسم</th>
+                        <th>الرقم العسكري</th>
+                        <th>الوحدة</th>
+                        <th>الوصف</th>
+                        <th>التاريخ</th>
+                        <th>الإجراء</th>
+                    </tr>
+                </thead>
+                <tbody id="requestsTableBody">
+                    <tr>
+                        <td>أحمد محمد علي</td>
+                        <td>12345678</td>
+                        <td>السرب 64</td>
+                        <td>طلب انضمام جديد - فني صيانة</td>
+                        <td>2026-04-25</td>
+                        <td>
+                            <button class="accept-request-btn button-small">قبول</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>محمود فاروق حسن</td>
+                        <td>87654321</td>
+                        <td>السرب 82</td>
+                        <td>طلب تحديث بيانات - طيار مقاتل</td>
+                        <td>2026-04-24</td>
+                        <td>
+                            <button class="accept-request-btn button-small">قبول</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>ياسين إبراهيم</td>
+                        <td>11223344</td>
+                        <td>السرب 45</td>
+                        <td>طلب إعادة تعيين كلمة المرور</td>
+                        <td>2026-04-23</td>
+                        <td>
+                            <button class="accept-request-btn button-small">قبول</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>كمال صبحي</td>
+                        <td>44332211</td>
+                        <td>القيادة</td>
+                        <td>طلب انضمام - إداري</td>
+                        <td>2026-04-22</td>
+                        <td>
+                            <button class="accept-request-btn button-small">قبول</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>سعيد عبد الله</td>
+                        <td>55667788</td>
+                        <td>السرب 64</td>
+                        <td>طلب انضمام - مهندس اتصالات</td>
+                        <td>2026-04-21</td>
+                        <td>
+                            <button class="accept-request-btn button-small">قبول</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>منصور محمد</td>
+                        <td>99001122</td>
+                        <td>السرب 82</td>
+                        <td>طلب انضمام - فني رادار</td>
+                        <td>2026-04-20</td>
+                        <td>
+                            <button class="accept-request-btn button-small">قبول</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>علي حسن</td>
+                        <td>33445566</td>
+                        <td>القيادة</td>
+                        <td>طلب انضمام - أمن ومعلومات</td>
+                        <td>2026-04-19</td>
+                        <td>
+                            <button class="accept-request-btn button-small">قبول</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>إيهاب جلال</td>
+                        <td>77889900</td>
+                        <td>السرب 45</td>
+                        <td>طلب انضمام - لوجستيات</td>
+                        <td>2026-04-18</td>
+                        <td>
+                            <button class="accept-request-btn button-small">قبول</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>سامح عبد العزيز</td>
+                        <td>12123434</td>
+                        <td>القيادة</td>
+                        <td>طلب انضمام - تدريب مهني</td>
+                        <td>2026-04-17</td>
+                        <td>
+                            <button class="accept-request-btn button-small">قبول</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<script src="~/js/Dashboard/Pages/requests.js" asp-append-version="true"></script>

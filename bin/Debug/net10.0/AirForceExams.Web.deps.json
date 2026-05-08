@@ -1,0 +1,73 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "AirForceExams.Web/1.0.0": {
+        "dependencies": {
+          "AirForceExams.Application": "1.0.0",
+          "AirForceExams.Domain": "1.0.0",
+          "AirForceExams.Infrastructure": "1.0.0"
+        },
+        "runtime": {
+          "AirForceExams.Web.dll": {}
+        }
+      },
+      "AirForceExams.Application/1.0.0": {
+        "dependencies": {
+          "AirForceExams.Domain": "1.0.0"
+        },
+        "runtime": {
+          "AirForceExams.Application.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "AirForceExams.Domain/1.0.0": {
+        "runtime": {
+          "AirForceExams.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "AirForceExams.Infrastructure/1.0.0": {
+        "dependencies": {
+          "AirForceExams.Application": "1.0.0",
+          "AirForceExams.Domain": "1.0.0"
+        },
+        "runtime": {
+          "AirForceExamsInfrastructure.dll": {
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "AirForceExams.Web/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "AirForceExams.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "AirForceExams.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "AirForceExams.Infrastructure/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

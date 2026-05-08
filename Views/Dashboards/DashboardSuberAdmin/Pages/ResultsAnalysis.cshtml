@@ -1,0 +1,276 @@
+@{
+    Layout = "~/Views/Dashboards/_Layout.cshtml";
+    ViewData["Title"] = "تحليل النتائج";
+    ViewData["CSS"] = "/css/Dashboard/Pages/results-analysis.css";
+}
+
+<div class="results-container" dir="rtl">
+    <div class="results-header">
+        <div class="content">
+            <h1 class="page-title">تحليل نتائج الطلاب</h1>
+            <p class="text-muted">نظرة شاملة على أداء الطلاب وتحليل نقاط الضعف والقوة.</p>
+        </div>
+        <div class="header-buttons">
+            <button id="openGeneralAnalysis" class="button button-secondary">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.21 15.89A10 10 0 1 1 8 2.83"/><path d="M22 12A10 10 0 0 0 12 2v10z"/></svg>
+                نظرة عامة على التحليل
+            </button>
+        </div>
+    </div>
+
+    <div class="results-filter-card">
+        <!-- ... existing filters ... -->
+        <div class="results-filters">
+            <div class="form-group">
+                <label for="searchFilter">بحث</label>
+                <input type="text" id="searchFilter" class="nav-input" placeholder="ابحث بالاسم...">
+            </div>
+            <div class="form-group">
+                <label for="rankingFilter">الترتيب</label>
+                <select id="rankingFilter" class="nav-input">
+                    <option value="highest">الأعلى درجة</option>
+                    <option value="lowest">الأقل درجة</option>
+                    <option value="newest">الأحدث</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="statusFilter">الحالة</label>
+                <select id="statusFilter" class="nav-input">
+                    <option value="">الكل</option>
+                    <option value="pass">ناجح</option>
+                    <option value="fail">راسب</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="unitFilter">الوحدة</label>
+                <select id="unitFilter" class="nav-input">
+                    <option value="">كل الوحدات</option>
+                    <option value="unit1">السرب 64</option>
+                    <option value="unit2">السرب 82</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="groupFilter">الفرقة</label>
+                <select id="groupFilter" class="nav-input">
+                    <option value="">كل الفرق</option>
+                    <option value="groupA">الفرقة أ</option>
+                    <option value="groupB">الفرقة ب</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="examFilter">الامتحان</label>
+                <select id="examFilter" class="nav-input">
+                    <option value="">كل الامتحانات</option>
+                    <option value="exam1">التكتيكات الجوية</option>
+                    <option value="exam2">الملاحة الجوية</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="aircraftFilter">نوع الطائرة</label>
+                <select id="aircraftFilter" class="nav-input">
+                    <option value="">الكل</option>
+                    <option value="f16">F-16</option>
+                    <option value="rafale">Rafale</option>
+                    <option value="mig29">MIG-29</option>
+                </select>
+            </div>
+        </div>
+    </div>
+
+    <div class="results-table-card">
+        <div class="table-responsive">
+            <table class="operations-table">
+                <thead>
+                    <tr>
+                        <th>اسم الطالب</th>
+                        <th>اسم الامتحان</th>
+                        <th>الحالة</th>
+                        <th>نوع الطائرة</th>
+                        <th>النسبة المئوية</th>
+                        <th>الدرجة</th>
+                        <th>الإجراءات</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>أحمد محمد علي</td>
+                        <td>امتحان التكتيكات الجوية</td>
+                        <td><span class="status-badge status-pass">ناجح</span></td>
+                        <td><span class="aircraft-type-tag">F-16</span></td>
+                        <td>
+                            <div class="row-progress-circuit">
+                                <svg viewBox="0 0 40 40">
+                                    <circle class="progress-bg" cx="20" cy="20" r="18"></circle>
+                                    <circle class="progress-bar" cx="20" cy="20" r="18" style="stroke-dashoffset: 22.6;"></circle> <!-- 80% -->
+                                </svg>
+                                <span class="row-progress-text">80%</span>
+                            </div>
+                        </td>
+                        <td>80/100</td>
+                        <td><button class="view-details-btn" onclick="openResultDetails(1)">تفاصيل الامتحان</button></td>
+                    </tr>
+                    <tr>
+                        <td>خالد محمود حسن</td>
+                        <td>اختبار الملاحة الجوية</td>
+                        <td><span class="status-badge status-fail">راسب</span></td>
+                        <td><span class="aircraft-type-tag">Rafale</span></td>
+                        <td>
+                            <div class="row-progress-circuit">
+                                <svg viewBox="0 0 40 40">
+                                    <circle class="progress-bg" cx="20" cy="20" r="18"></circle>
+                                    <circle class="progress-bar bar-fail" cx="20" cy="20" r="18" style="stroke-dashoffset: 62.1;"></circle> <!-- 45% -->
+                                </svg>
+                                <span class="row-progress-text">45%</span>
+                            </div>
+                        </td>
+                        <td>45/100</td>
+                        <td><button class="view-details-btn" onclick="openResultDetails(2)">تفاصيل الامتحان</button></td>
+                    </tr>
+                    <tr>
+                        <td>أحمد محمد علي</td>
+                        <td>امتحان التكتيكات الجوية</td>
+                        <td><span class="status-badge status-pass">ناجح</span></td>
+                        <td><span class="aircraft-type-tag">F-16</span></td>
+                        <td>
+                            <div class="row-progress-circuit">
+                                <svg viewBox="0 0 40 40">
+                                    <circle class="progress-bg" cx="20" cy="20" r="18"></circle>
+                                    <circle class="progress-bar" cx="20" cy="20" r="18" style="stroke-dashoffset: 22.6;"></circle> <!-- 80% -->
+                                </svg>
+                                <span class="row-progress-text">80%</span>
+                            </div>
+                        </td>
+                        <td>80/100</td>
+                        <td><button class="view-details-btn" onclick="openResultDetails(1)">تفاصيل الامتحان</button></td>
+                    </tr>
+                    <tr>
+                        <td>خالد محمود حسن</td>
+                        <td>اختبار الملاحة الجوية</td>
+                        <td><span class="status-badge status-fail">راسب</span></td>
+                        <td><span class="aircraft-type-tag">Rafale</span></td>
+                        <td>
+                            <div class="row-progress-circuit">
+                                <svg viewBox="0 0 40 40">
+                                    <circle class="progress-bg" cx="20" cy="20" r="18"></circle>
+                                    <circle class="progress-bar bar-fail" cx="20" cy="20" r="18" style="stroke-dashoffset: 62.1;"></circle> <!-- 45% -->
+                                </svg>
+                                <span class="row-progress-text">45%</span>
+                            </div>
+                        </td>
+                        <td>45/100</td>
+                        <td><button class="view-details-btn" onclick="openResultDetails(2)">تفاصيل الامتحان</button></td>
+                    </tr>
+                    <tr>
+                        <td>أحمد محمد علي</td>
+                        <td>امتحان التكتيكات الجوية</td>
+                        <td><span class="status-badge status-pass">ناجح</span></td>
+                        <td><span class="aircraft-type-tag">F-16</span></td>
+                        <td>
+                            <div class="row-progress-circuit">
+                                <svg viewBox="0 0 40 40">
+                                    <circle class="progress-bg" cx="20" cy="20" r="18"></circle>
+                                    <circle class="progress-bar" cx="20" cy="20" r="18" style="stroke-dashoffset: 22.6;"></circle> <!-- 80% -->
+                                </svg>
+                                <span class="row-progress-text">80%</span>
+                            </div>
+                        </td>
+                        <td>80/100</td>
+                        <td><button class="view-details-btn" onclick="openResultDetails(1)">تفاصيل الامتحان</button></td>
+                    </tr>
+                    <tr>
+                        <td>خالد محمود حسن</td>
+                        <td>اختبار الملاحة الجوية</td>
+                        <td><span class="status-badge status-fail">راسب</span></td>
+                        <td><span class="aircraft-type-tag">Rafale</span></td>
+                        <td>
+                            <div class="row-progress-circuit">
+                                <svg viewBox="0 0 40 40">
+                                    <circle class="progress-bg" cx="20" cy="20" r="18"></circle>
+                                    <circle class="progress-bar bar-fail" cx="20" cy="20" r="18" style="stroke-dashoffset: 62.1;"></circle> <!-- 45% -->
+                                </svg>
+                                <span class="row-progress-text">45%</span>
+                            </div>
+                        </td>
+                        <td>45/100</td>
+                        <td><button class="view-details-btn" onclick="openResultDetails(2)">تفاصيل الامتحان</button></td>
+                    </tr>
+                    <tr>
+                        <td>أحمد محمد علي</td>
+                        <td>امتحان التكتيكات الجوية</td>
+                        <td><span class="status-badge status-pass">ناجح</span></td>
+                        <td><span class="aircraft-type-tag">F-16</span></td>
+                        <td>
+                            <div class="row-progress-circuit">
+                                <svg viewBox="0 0 40 40">
+                                    <circle class="progress-bg" cx="20" cy="20" r="18"></circle>
+                                    <circle class="progress-bar" cx="20" cy="20" r="18" style="stroke-dashoffset: 22.6;"></circle> <!-- 80% -->
+                                </svg>
+                                <span class="row-progress-text">80%</span>
+                            </div>
+                        </td>
+                        <td>80/100</td>
+                        <td><button class="view-details-btn" onclick="openResultDetails(1)">تفاصيل الامتحان</button></td>
+                    </tr>
+                    <tr>
+                        <td>خالد محمود حسن</td>
+                        <td>اختبار الملاحة الجوية</td>
+                        <td><span class="status-badge status-fail">راسب</span></td>
+                        <td><span class="aircraft-type-tag">Rafale</span></td>
+                        <td>
+                            <div class="row-progress-circuit">
+                                <svg viewBox="0 0 40 40">
+                                    <circle class="progress-bg" cx="20" cy="20" r="18"></circle>
+                                    <circle class="progress-bar bar-fail" cx="20" cy="20" r="18" style="stroke-dashoffset: 62.1;"></circle> <!-- 45% -->
+                                </svg>
+                                <span class="row-progress-text">45%</span>
+                            </div>
+                        </td>
+                        <td>45/100</td>
+                        <td><button class="view-details-btn" onclick="openResultDetails(2)">تفاصيل الامتحان</button></td>
+                    </tr>
+                    <tr>
+                        <td>أحمد محمد علي</td>
+                        <td>امتحان التكتيكات الجوية</td>
+                        <td><span class="status-badge status-pass">ناجح</span></td>
+                        <td><span class="aircraft-type-tag">F-16</span></td>
+                        <td>
+                            <div class="row-progress-circuit">
+                                <svg viewBox="0 0 40 40">
+                                    <circle class="progress-bg" cx="20" cy="20" r="18"></circle>
+                                    <circle class="progress-bar" cx="20" cy="20" r="18" style="stroke-dashoffset: 22.6;"></circle> <!-- 80% -->
+                                </svg>
+                                <span class="row-progress-text">80%</span>
+                            </div>
+                        </td>
+                        <td>80/100</td>
+                        <td><button class="view-details-btn" onclick="openResultDetails(1)">تفاصيل الامتحان</button></td>
+                    </tr>
+                    <tr>
+                        <td>خالد محمود حسن</td>
+                        <td>اختبار الملاحة الجوية</td>
+                        <td><span class="status-badge status-fail">راسب</span></td>
+                        <td><span class="aircraft-type-tag">Rafale</span></td>
+                        <td>
+                            <div class="row-progress-circuit">
+                                <svg viewBox="0 0 40 40">
+                                    <circle class="progress-bg" cx="20" cy="20" r="18"></circle>
+                                    <circle class="progress-bar bar-fail" cx="20" cy="20" r="18" style="stroke-dashoffset: 62.1;"></circle> <!-- 45% -->
+                                </svg>
+                                <span class="row-progress-text">45%</span>
+                            </div>
+                        </td>
+                        <td>45/100</td>
+                        <td><button class="view-details-btn" onclick="openResultDetails(2)">تفاصيل الامتحان</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+</div>
+
+<partial name="~/Views/Dashboards/DashboardSuberAdmin/Components/ResultAnalysisCard.cshtml" />
+<partial name="~/Views/Dashboards/DashboardSuberAdmin/Components/GeneralAnalysisCard.cshtml" />
+
+<script src="~/js/Dashboard/Pages/results-analysis.js" asp-append-version="true"></script>

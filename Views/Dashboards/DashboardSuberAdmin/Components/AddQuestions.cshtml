@@ -1,0 +1,51 @@
+<div id="addQuestionsOverlay" class="glass-overlay hidden-card" dir="rtl">
+    <div class="glass-card">
+        <h3>إضافة أسئلة لبنك الأسئلة</h3>
+        <form id="addQuestionsForm">
+            <div class="manual-questions-zone" id="manualQuestionsZone">
+                <div class="zone-header">
+                    <div class="question-type-pills">
+                        <div class="type-pill pill-tf" id="addTFQuestion"> 
+                            <div class="pill-icon">✓</div> 
+                            <span>صح/خطأ</span> 
+                        </div> 
+                        <div class="type-pill pill-essay" id="addEssayQuestion"> 
+                            <div class="pill-icon">✎</div> 
+                            <span>مقال</span> 
+                        </div> 
+                        <div class="type-pill pill-mcq" id="addMCQQuestion"> 
+                            <div class="pill-icon">⋮</div> 
+                            <span>خيارات</span> 
+                        </div> 
+                    </div> 
+                </div> 
+
+                <div class="questions-view-container"> 
+                    <div class="questions-wrapper-scroll" id="questionsContainer"> 
+                        <div class="empty-zone-state" id="emptyQuestionsState">
+                            <div class="state-icon">📝</div>
+                            <p>لا يوجد أسئلة مضافة بعد</p>
+                            <span>اختر نوع السؤال من الأعلى للبدء</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="file-upload-section">
+                <div class="section-divider"><span>أو رفع ملف جاهز</span></div>
+                <div class="file-upload-wrapper">
+                    <input type="file" id="addQuestionsFile" class="file-input" accept=".pdf,.doc,.docx">
+                    <label for="addQuestionsFile" class="file-label">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                        <span>اختر ملف... (.pdf, .doc, .docx)</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="card-actions">
+                <button type="button" class="btn btn-cancel" id="cancelAddQuestionsBtn">إلغاء</button>
+                <button type="submit" class="btn btn-send">إضافة</button>
+            </div>
+        </form>
+    </div>
+</div>

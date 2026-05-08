@@ -1,0 +1,74 @@
+<div id="examEditOverlay" class="glass-overlay hidden-card" dir="rtl">
+    <div class="glass-card">
+        <h3>تعديل بيانات الامتحان</h3>
+        <form id="examEditForm">
+            <div class="form-group">
+                <label for="editExamName">اسم الامتحان</label>
+                <input type="text" id="editExamName" class="nav-input" placeholder="أدخل اسم الامتحان" required>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="editExamUnit">اختيار الوحدة</label>
+                    <select id="editExamUnit" class="nav-input" required>
+                        <option value="السرب 64">السرب 64</option>
+                        <option value="السرب 82">السرب 82</option>
+                        <option value="السرب 45">السرب 45</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="editExamAircraft">الطراز (المقاتلة)</label>
+                    <select id="editExamAircraft" class="nav-input" required>
+                        <option value="F-16">F-16</option>
+                        <option value="Rafale">Rafale</option>
+                        <option value="MIG-29">MIG-29</option>
+                        <option value="Apache">Apache</option>
+                        <option value="Mirage">Mirage</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="editExamTeam">اختيار الفرقة</label>
+                    <select id="editExamTeam" class="nav-input" required>
+                        <option value="الفرقة أ">الفرقة أ</option>
+                        <option value="الفرقة ب">الفرقة ب</option>
+                        <option value="الفرقة ج">الفرقة ج</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="editExamPassword">الباسورد (اختياري)</label>
+                    <input type="password" id="editExamPassword" class="nav-input" placeholder="أدخل باسورد جديد في حالة الرغبة في التغيير">
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="editExamStart">وقت البدء</label>
+                    <input type="datetime-local" id="editExamStart" class="nav-input">
+                </div>
+                <div class="form-group">
+                    <label for="editExamEnd">وقت الانتهاء</label>
+                    <input type="datetime-local" id="editExamEnd" class="nav-input">
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="editExamFile">تحديث بنك الأسئلة (اختياري)</label>
+                <div class="file-upload-wrapper">
+                    <input type="file" id="editExamFile" class="file-input" accept=".pdf,.doc,.docx">
+                    <label for="editExamFile" class="file-label">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                        <span>اختر ملف جديد... (.pdf, .doc, .docx)</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="card-actions">
+                <button type="button" class="btn btn-cancel" id="cancelEditExamBtn">إلغاء</button>
+                <button type="submit" class="btn btn-send">حفظ التعديلات</button>
+            </div>
+        </form>
+    </div>
+</div>

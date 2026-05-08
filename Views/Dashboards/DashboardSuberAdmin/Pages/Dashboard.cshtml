@@ -1,0 +1,627 @@
+@{
+    Layout = "~/Views/Dashboards/_Layout.cshtml";
+    ViewData["Title"] = "لوحة التحكم";
+    ViewData["CSS"] = "/css/Dashboard/Pages/dashbord.css";
+}
+
+<div class="dashboard-container">
+    <div class="dashboard-header">
+        <h1 class="page-title">نظرة عامة على النظام</h1>
+        <p class="text-muted">ملخص سريع للإحصائيات والعمليات الأخيرة المتعلقة بمنظومة الامتحانات.</p>
+    </div>
+
+    <div class="stats-grid">
+        <div class="stat-card">
+            <div class="stat-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="9" cy="7" r="4"></circle>
+                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+            </div>
+            <div class="stat-info">
+                <h3>إجمالي المختبرين</h3>
+                <h2>1,254</h2>
+            </div>
+        </div>
+
+        <div class="stat-card">
+            <div class="stat-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path>
+                </svg>
+            </div>
+            <div class="stat-info">
+                <h3>الامتحانات النشطة</h3>
+                <h2>32</h2>
+            </div>
+        </div>
+
+        <div class="stat-card">
+            <div class="stat-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                </svg>
+            </div>
+            <div class="stat-info">
+                <h3>معدل النجاح</h3>
+                <h2>86%</h2>
+            </div>
+        </div>
+
+        <div class="stat-card">
+            <div class="stat-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+            </div>
+            <div class="stat-info">
+                <h3>المهام المعلقة</h3>
+                <h2>14</h2>
+            </div>
+        </div>
+    </div>
+
+    <div class="dashboard-content">
+        <div class="glass-panel static-charts-section">
+            <h3>معدل أداء الاختبارات الأسبوعي</h3>
+            <div class="css-bar-chart">
+                <div class="bar" style="height: 45%;" data-value="45"><span>الأحد</span></div>
+                <div class="bar" style="height: 60%;" data-value="60"><span>الإثنين</span></div>
+                <div class="bar" style="height: 85%;" data-value="85"><span>الثلاثاء</span></div>
+                <div class="bar" style="height: 50%;" data-value="50"><span>الأربعاء</span></div>
+                <div class="bar" style="height: 90%;" data-value="90"><span>الخميس</span></div>
+                <div class="bar" style="height: 30%;" data-value="30"><span>الجمعة</span></div>
+                <div class="bar" style="height: 70%;" data-value="70"><span>السبت</span></div>
+            </div>
+        </div>
+
+        <div class="glass-panel recent-operations">
+            <h3>سجل العمليات الأخيرة</h3>
+            <div class="table-responsive">
+                <table class="operations-table">
+                    <thead>
+                        <tr>
+                            <th>العملية</th>
+                            <th>المستخدم</th>
+                            <th>التاريخ</th>
+                            <th>الحالة</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>إضافة امتحان جديد</td>
+                            <td>أحمد محمود</td>
+                            <td>منذ ساعتين</td>
+                            <td><span class="status-badge status-completed">مكتمل</span></td>
+                        </tr>
+                        <tr>
+                            <td>تسجيل درجة تقييم</td>
+                            <td>مصطفى كمال</td>
+                            <td>منذ 4 ساعات</td>
+                            <td><span class="status-badge status-completed">مكتمل</span></td>
+                        </tr>
+                        <tr>
+                            <td>تحديث بيانات طالب</td>
+                            <td>إبراهيم حسن</td>
+                            <td>منذ 5 ساعات</td>
+                            <td><span class="status-badge status-pending">قيد الانتظار</span></td>
+                        </tr>
+                        <tr>
+                            <td>حذف سجل قديم</td>
+                            <td>طارق عبدالمجيد</td>
+                            <td>أمس</td>
+                            <td><span class="status-badge status-failed">فشل</span></td>
+                        </tr>
+                        <tr>
+                            <td>اعتماد النتيجة النهائية</td>
+                            <td>محمود فوزي</td>
+                            <td>أمس</td>
+                            <td><span class="status-badge status-completed">مكتمل</span></td>
+                        </tr>
+                        <tr>
+                            <td>إضافة امتحان جديد</td>
+                            <td>أحمد محمود</td>
+                            <td>منذ ساعتين</td>
+                            <td><span class="status-badge status-completed">مكتمل</span></td>
+                        </tr>
+                        <tr>
+                            <td>تسجيل درجة تقييم</td>
+                            <td>مصطفى كمال</td>
+                            <td>منذ 4 ساعات</td>
+                            <td><span class="status-badge status-completed">مكتمل</span></td>
+                        </tr>
+                        <tr>
+                            <td>تحديث بيانات طالب</td>
+                            <td>إبراهيم حسن</td>
+                            <td>منذ 5 ساعات</td>
+                            <td><span class="status-badge status-pending">قيد الانتظار</span></td>
+                        </tr>
+                        <tr>
+                            <td>حذف سجل قديم</td>
+                            <td>طارق عبدالمجيد</td>
+                            <td>أمس</td>
+                            <td><span class="status-badge status-failed">فشل</span></td>
+                        </tr>
+                        <tr>
+                            <td>اعتماد النتيجة النهائية</td>
+                            <td>محمود فوزي</td>
+                            <td>أمس</td>
+                            <td><span class="status-badge status-completed">مكتمل</span></td>
+                        </tr>
+                        <tr>
+                            <td>إضافة امتحان جديد</td>
+                            <td>أحمد محمود</td>
+                            <td>منذ ساعتين</td>
+                            <td><span class="status-badge status-completed">مكتمل</span></td>
+                        </tr>
+                        <tr>
+                            <td>تسجيل درجة تقييم</td>
+                            <td>مصطفى كمال</td>
+                            <td>منذ 4 ساعات</td>
+                            <td><span class="status-badge status-completed">مكتمل</span></td>
+                        </tr>
+                        <tr>
+                            <td>تحديث بيانات طالب</td>
+                            <td>إبراهيم حسن</td>
+                            <td>منذ 5 ساعات</td>
+                            <td><span class="status-badge status-pending">قيد الانتظار</span></td>
+                        </tr>
+                        <tr>
+                            <td>حذف سجل قديم</td>
+                            <td>طارق عبدالمجيد</td>
+                            <td>أمس</td>
+                            <td><span class="status-badge status-failed">فشل</span></td>
+                        </tr>
+                        <tr>
+                            <td>اعتماد النتيجة النهائية</td>
+                            <td>محمود فوزي</td>
+                            <td>أمس</td>
+                            <td><span class="status-badge status-completed">مكتمل</span></td>
+                        </tr>
+                        <tr>
+                            <td>إضافة امتحان جديد</td>
+                            <td>أحمد محمود</td>
+                            <td>منذ ساعتين</td>
+                            <td><span class="status-badge status-completed">مكتمل</span></td>
+                        </tr>
+                        <tr>
+                            <td>تسجيل درجة تقييم</td>
+                            <td>مصطفى كمال</td>
+                            <td>منذ 4 ساعات</td>
+                            <td><span class="status-badge status-completed">مكتمل</span></td>
+                        </tr>
+                        <tr>
+                            <td>تحديث بيانات طالب</td>
+                            <td>إبراهيم حسن</td>
+                            <td>منذ 5 ساعات</td>
+                            <td><span class="status-badge status-pending">قيد الانتظار</span></td>
+                        </tr>
+                        <tr>
+                            <td>حذف سجل قديم</td>
+                            <td>طارق عبدالمجيد</td>
+                            <td>أمس</td>
+                            <td><span class="status-badge status-failed">فشل</span></td>
+                        </tr>
+                        <tr>
+                            <td>اعتماد النتيجة النهائية</td>
+                            <td>محمود فوزي</td>
+                            <td>أمس</td>
+                            <td><span class="status-badge status-completed">مكتمل</span></td>
+                        </tr>
+                        <tr>
+                            <td>إضافة امتحان جديد</td>
+                            <td>أحمد محمود</td>
+                            <td>منذ ساعتين</td>
+                            <td><span class="status-badge status-completed">مكتمل</span></td>
+                        </tr>
+                        <tr>
+                            <td>تسجيل درجة تقييم</td>
+                            <td>مصطفى كمال</td>
+                            <td>منذ 4 ساعات</td>
+                            <td><span class="status-badge status-completed">مكتمل</span></td>
+                        </tr>
+                        <tr>
+                            <td>تحديث بيانات طالب</td>
+                            <td>إبراهيم حسن</td>
+                            <td>منذ 5 ساعات</td>
+                            <td><span class="status-badge status-pending">قيد الانتظار</span></td>
+                        </tr>
+                        <tr>
+                            <td>حذف سجل قديم</td>
+                            <td>طارق عبدالمجيد</td>
+                            <td>أمس</td>
+                            <td><span class="status-badge status-failed">فشل</span></td>
+                        </tr>
+                        <tr>
+                            <td>اعتماد النتيجة النهائية</td>
+                            <td>محمود فوزي</td>
+                            <td>أمس</td>
+                            <td><span class="status-badge status-completed">مكتمل</span></td>
+                        </tr>
+                        <tr>
+                            <td>إضافة امتحان جديد</td>
+                            <td>أحمد محمود</td>
+                            <td>منذ ساعتين</td>
+                            <td><span class="status-badge status-completed">مكتمل</span></td>
+                        </tr>
+                        <tr>
+                            <td>تسجيل درجة تقييم</td>
+                            <td>مصطفى كمال</td>
+                            <td>منذ 4 ساعات</td>
+                            <td><span class="status-badge status-completed">مكتمل</span></td>
+                        </tr>
+                        <tr>
+                            <td>تحديث بيانات طالب</td>
+                            <td>إبراهيم حسن</td>
+                            <td>منذ 5 ساعات</td>
+                            <td><span class="status-badge status-pending">قيد الانتظار</span></td>
+                        </tr>
+                        <tr>
+                            <td>حذف سجل قديم</td>
+                            <td>طارق عبدالمجيد</td>
+                            <td>أمس</td>
+                            <td><span class="status-badge status-failed">فشل</span></td>
+                        </tr>
+                        <tr>
+                            <td>اعتماد النتيجة النهائية</td>
+                            <td>محمود فوزي</td>
+                            <td>أمس</td>
+                            <td><span class="status-badge status-completed">مكتمل</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    <div class="dashboard-bottom-row">
+        <div class="glass-panel map-card">
+            <h3>خريطة توزيع الوحدات والمراكز</h3>
+            <div class="map-container">
+                <img src="~/assets/Images/Map of Egypt.png" alt="Map of Egypt" />
+                <div class="map-marker" style="top: 25%; left: 45%;">
+                    <span class="pulse"></span>
+                    <div class="marker-tooltip">قاعدة بلبيس الجوية</div>
+                </div>
+                <div class="map-marker" style="top: 15%; left: 52%;">
+                    <span class="pulse"></span>
+                    <div class="marker-tooltip">قاعدة المنصورة</div>
+                </div>
+                <div class="map-marker" style="top: 40%; left: 60%;">
+                    <span class="pulse"></span>
+                    <div class="marker-tooltip">قاعدة الغردقة</div>
+                </div>
+                <div class="map-marker" style="top: 65%; left: 55%;">
+                    <span class="pulse"></span>
+                    <div class="marker-tooltip">قاعدة أسوان</div>
+                </div>
+                <div class="map-marker" style="top: 25%; left: 30%;">
+                    <span class="pulse"></span>
+                    <div class="marker-tooltip">قاعدة مطروح</div>
+                </div>
+            </div>
+        </div>
+        <div class="glass-panel channels-card">
+            <div class="channels-header">
+                <h3>تفاصيل الامتحانات ونسب النجاح</h3>
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#9ca3af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="1"></circle>
+                    <circle cx="12" cy="5" r="1"></circle>
+                    <circle cx="12" cy="19" r="1"></circle>
+                </svg>
+            </div>
+            
+            <div class="channels-stats-row">
+                <div class="c-stat-group">
+                    <div class="c-stat-label">
+                        <div class="dot dot-organic"></div>
+                        <span>الناجحين</span>
+                    </div>
+                    <h4>48.36%</h4>
+                </div>
+                <div class="c-stat-group">
+                    <div class="c-stat-label">
+                        <div class="dot dot-referral"></div>
+                        <span>الراسبين</span>
+                    </div>
+                    <h4>32.87%</h4>
+                </div>
+                <div class="c-stat-group">
+                    <div class="c-stat-label">
+                        <div class="dot dot-invalid"></div>
+                        <span>الغياب</span>
+                    </div>
+                    <h4>28.30%</h4>
+                </div>
+            </div>
+
+            <div class="channels-bars">
+                <div class="c-bar-group organic" style="flex: 48;"></div>
+                <div class="c-bar-group referral" style="flex: 33;"></div>
+                <div class="c-bar-group invalid" style="flex: 28;"></div>
+            </div>
+
+            <div class="channels-table">
+                <div class="c-table-header">
+                    <span style="flex: 2; text-align: right;">الامتحان</span>
+                    <span style="flex: 1; text-align: center;">النسبة</span>
+                    <span style="flex: 1; text-align: left;">الإجمالي</span>
+                </div>
+                <div class="c-table-row">
+                    <div class="c-name">
+                        <div class="c-icon" style="background: linear-gradient(135deg, #d75454, #8b0000);">
+                            <svg viewBox="0 0 24 24" width="14" height="14" stroke="white" stroke-width="2" fill="none" class="css-i6dzq1"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><polyline points="2 12 12 17 22 12"></polyline><polyline points="2 17 12 22 22 17"></polyline></svg>
+                        </div>
+                        <span>امتحان الطيران</span>
+                    </div>
+                    <span class="c-percent">65%</span>
+                    <span class="c-total">17,143</span>
+                </div>
+                <div class="c-table-row">
+                    <div class="c-name">
+                        <div class="c-icon" style="background: #b11212;">
+                            <svg viewBox="0 0 24 24" width="14" height="14" stroke="white" stroke-width="2" fill="none"><circle cx="12" cy="12" r="10"></circle><path d="M16.24 7.76l-2.12 6.36-6.36 2.12 2.12-6.36 6.36-2.12z"></path></svg>
+                        </div>
+                        <span>امتحان الملاحة</span>
+                    </div>
+                    <span class="c-percent">55%</span>
+                    <span class="c-total">14,321</span>
+                </div>
+                <div class="c-table-row">
+                    <div class="c-name">
+                        <div class="c-icon" style="background: #4a0a0a; border: 1px solid #8b0000;">
+                             <svg viewBox="0 0 24 24" width="14" height="14" stroke="#d75454" stroke-width="2" fill="none"><circle cx="12" cy="12" r="10"></circle><line x1="22" y1="12" x2="18" y2="12"></line><line x1="6" y1="12" x2="2" y2="12"></line><line x1="12" y1="6" x2="12" y2="2"></line><line x1="12" y1="22" x2="12" y2="18"></line></svg>
+                        </div>
+                        <span>امتحان الرماية</span>
+                    </div>
+                    <span class="c-percent">43%</span>
+                    <span class="c-total">11,843</span>
+                </div>
+                <div class="c-table-row">
+                    <div class="c-name">
+                        <div class="c-icon" style="background: linear-gradient(135deg, #d75454, #8b0000);">
+                            <svg viewBox="0 0 24 24" width="14" height="14" stroke="white" stroke-width="2" fill="none" class="css-i6dzq1"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><polyline points="2 12 12 17 22 12"></polyline><polyline points="2 17 12 22 22 17"></polyline></svg>
+                        </div>
+                        <span>امتحان الطيران</span>
+                    </div>
+                    <span class="c-percent">65%</span>
+                    <span class="c-total">17,143</span>
+                </div>
+                <div class="c-table-row">
+                    <div class="c-name">
+                        <div class="c-icon" style="background: #b11212;">
+                            <svg viewBox="0 0 24 24" width="14" height="14" stroke="white" stroke-width="2" fill="none"><circle cx="12" cy="12" r="10"></circle><path d="M16.24 7.76l-2.12 6.36-6.36 2.12 2.12-6.36 6.36-2.12z"></path></svg>
+                        </div>
+                        <span>امتحان الملاحة</span>
+                    </div>
+                    <span class="c-percent">55%</span>
+                    <span class="c-total">14,321</span>
+                </div>
+                <div class="c-table-row">
+                    <div class="c-name">
+                        <div class="c-icon" style="background: #4a0a0a; border: 1px solid #8b0000;">
+                             <svg viewBox="0 0 24 24" width="14" height="14" stroke="#d75454" stroke-width="2" fill="none"><circle cx="12" cy="12" r="10"></circle><line x1="22" y1="12" x2="18" y2="12"></line><line x1="6" y1="12" x2="2" y2="12"></line><line x1="12" y1="6" x2="12" y2="2"></line><line x1="12" y1="22" x2="12" y2="18"></line></svg>
+                        </div>
+                        <span>امتحان الرماية</span>
+                    </div>
+                    <span class="c-percent">43%</span>
+                    <span class="c-total">11,843</span>
+                </div>
+                <div class="c-table-row">
+                    <div class="c-name">
+                        <div class="c-icon" style="background: linear-gradient(135deg, #d75454, #8b0000);">
+                            <svg viewBox="0 0 24 24" width="14" height="14" stroke="white" stroke-width="2" fill="none" class="css-i6dzq1"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><polyline points="2 12 12 17 22 12"></polyline><polyline points="2 17 12 22 22 17"></polyline></svg>
+                        </div>
+                        <span>امتحان الطيران</span>
+                    </div>
+                    <span class="c-percent">65%</span>
+                    <span class="c-total">17,143</span>
+                </div>
+                <div class="c-table-row">
+                    <div class="c-name">
+                        <div class="c-icon" style="background: #b11212;">
+                            <svg viewBox="0 0 24 24" width="14" height="14" stroke="white" stroke-width="2" fill="none"><circle cx="12" cy="12" r="10"></circle><path d="M16.24 7.76l-2.12 6.36-6.36 2.12 2.12-6.36 6.36-2.12z"></path></svg>
+                        </div>
+                        <span>امتحان الملاحة</span>
+                    </div>
+                    <span class="c-percent">55%</span>
+                    <span class="c-total">14,321</span>
+                </div>
+                <div class="c-table-row">
+                    <div class="c-name">
+                        <div class="c-icon" style="background: #4a0a0a; border: 1px solid #8b0000;">
+                             <svg viewBox="0 0 24 24" width="14" height="14" stroke="#d75454" stroke-width="2" fill="none"><circle cx="12" cy="12" r="10"></circle><line x1="22" y1="12" x2="18" y2="12"></line><line x1="6" y1="12" x2="2" y2="12"></line><line x1="12" y1="6" x2="12" y2="2"></line><line x1="12" y1="22" x2="12" y2="18"></line></svg>
+                        </div>
+                        <span>امتحان الرماية</span>
+                    </div>
+                    <span class="c-percent">43%</span>
+                    <span class="c-total">11,843</span>
+                </div>
+                <div class="c-table-row">
+                    <div class="c-name">
+                        <div class="c-icon" style="background: linear-gradient(135deg, #d75454, #8b0000);">
+                            <svg viewBox="0 0 24 24" width="14" height="14" stroke="white" stroke-width="2" fill="none" class="css-i6dzq1"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><polyline points="2 12 12 17 22 12"></polyline><polyline points="2 17 12 22 22 17"></polyline></svg>
+                        </div>
+                        <span>امتحان الطيران</span>
+                    </div>
+                    <span class="c-percent">65%</span>
+                    <span class="c-total">17,143</span>
+                </div>
+                <div class="c-table-row">
+                    <div class="c-name">
+                        <div class="c-icon" style="background: #b11212;">
+                            <svg viewBox="0 0 24 24" width="14" height="14" stroke="white" stroke-width="2" fill="none"><circle cx="12" cy="12" r="10"></circle><path d="M16.24 7.76l-2.12 6.36-6.36 2.12 2.12-6.36 6.36-2.12z"></path></svg>
+                        </div>
+                        <span>امتحان الملاحة</span>
+                    </div>
+                    <span class="c-percent">55%</span>
+                    <span class="c-total">14,321</span>
+                </div>
+                <div class="c-table-row">
+                    <div class="c-name">
+                        <div class="c-icon" style="background: #4a0a0a; border: 1px solid #8b0000;">
+                             <svg viewBox="0 0 24 24" width="14" height="14" stroke="#d75454" stroke-width="2" fill="none"><circle cx="12" cy="12" r="10"></circle><line x1="22" y1="12" x2="18" y2="12"></line><line x1="6" y1="12" x2="2" y2="12"></line><line x1="12" y1="6" x2="12" y2="2"></line><line x1="12" y1="22" x2="12" y2="18"></line></svg>
+                        </div>
+                        <span>امتحان الرماية</span>
+                    </div>
+                    <span class="c-percent">43%</span>
+                    <span class="c-total">11,843</span>
+                </div>
+                <div class="c-table-row">
+                    <div class="c-name">
+                        <div class="c-icon" style="background: linear-gradient(135deg, #d75454, #8b0000);">
+                            <svg viewBox="0 0 24 24" width="14" height="14" stroke="white" stroke-width="2" fill="none" class="css-i6dzq1"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><polyline points="2 12 12 17 22 12"></polyline><polyline points="2 17 12 22 22 17"></polyline></svg>
+                        </div>
+                        <span>امتحان الطيران</span>
+                    </div>
+                    <span class="c-percent">65%</span>
+                    <span class="c-total">17,143</span>
+                </div>
+                <div class="c-table-row">
+                    <div class="c-name">
+                        <div class="c-icon" style="background: #b11212;">
+                            <svg viewBox="0 0 24 24" width="14" height="14" stroke="white" stroke-width="2" fill="none"><circle cx="12" cy="12" r="10"></circle><path d="M16.24 7.76l-2.12 6.36-6.36 2.12 2.12-6.36 6.36-2.12z"></path></svg>
+                        </div>
+                        <span>امتحان الملاحة</span>
+                    </div>
+                    <span class="c-percent">55%</span>
+                    <span class="c-total">14,321</span>
+                </div>
+                <div class="c-table-row">
+                    <div class="c-name">
+                        <div class="c-icon" style="background: #4a0a0a; border: 1px solid #8b0000;">
+                             <svg viewBox="0 0 24 24" width="14" height="14" stroke="#d75454" stroke-width="2" fill="none"><circle cx="12" cy="12" r="10"></circle><line x1="22" y1="12" x2="18" y2="12"></line><line x1="6" y1="12" x2="2" y2="12"></line><line x1="12" y1="6" x2="12" y2="2"></line><line x1="12" y1="22" x2="12" y2="18"></line></svg>
+                        </div>
+                        <span>امتحان الرماية</span>
+                    </div>
+                    <span class="c-percent">43%</span>
+                    <span class="c-total">11,843</span>
+                </div>
+                <div class="c-table-row">
+                    <div class="c-name">
+                        <div class="c-icon" style="background: linear-gradient(135deg, #d75454, #8b0000);">
+                            <svg viewBox="0 0 24 24" width="14" height="14" stroke="white" stroke-width="2" fill="none" class="css-i6dzq1"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><polyline points="2 12 12 17 22 12"></polyline><polyline points="2 17 12 22 22 17"></polyline></svg>
+                        </div>
+                        <span>امتحان الطيران</span>
+                    </div>
+                    <span class="c-percent">65%</span>
+                    <span class="c-total">17,143</span>
+                </div>
+                <div class="c-table-row">
+                    <div class="c-name">
+                        <div class="c-icon" style="background: #b11212;">
+                            <svg viewBox="0 0 24 24" width="14" height="14" stroke="white" stroke-width="2" fill="none"><circle cx="12" cy="12" r="10"></circle><path d="M16.24 7.76l-2.12 6.36-6.36 2.12 2.12-6.36 6.36-2.12z"></path></svg>
+                        </div>
+                        <span>امتحان الملاحة</span>
+                    </div>
+                    <span class="c-percent">55%</span>
+                    <span class="c-total">14,321</span>
+                </div>
+                <div class="c-table-row">
+                    <div class="c-name">
+                        <div class="c-icon" style="background: #4a0a0a; border: 1px solid #8b0000;">
+                             <svg viewBox="0 0 24 24" width="14" height="14" stroke="#d75454" stroke-width="2" fill="none"><circle cx="12" cy="12" r="10"></circle><line x1="22" y1="12" x2="18" y2="12"></line><line x1="6" y1="12" x2="2" y2="12"></line><line x1="12" y1="6" x2="12" y2="2"></line><line x1="12" y1="22" x2="12" y2="18"></line></svg>
+                        </div>
+                        <span>امتحان الرماية</span>
+                    </div>
+                    <span class="c-percent">43%</span>
+                    <span class="c-total">11,843</span>
+                </div>
+                <div class="c-table-row">
+                    <div class="c-name">
+                        <div class="c-icon" style="background: linear-gradient(135deg, #d75454, #8b0000);">
+                            <svg viewBox="0 0 24 24" width="14" height="14" stroke="white" stroke-width="2" fill="none" class="css-i6dzq1"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><polyline points="2 12 12 17 22 12"></polyline><polyline points="2 17 12 22 22 17"></polyline></svg>
+                        </div>
+                        <span>امتحان الطيران</span>
+                    </div>
+                    <span class="c-percent">65%</span>
+                    <span class="c-total">17,143</span>
+                </div>
+                <div class="c-table-row">
+                    <div class="c-name">
+                        <div class="c-icon" style="background: #b11212;">
+                            <svg viewBox="0 0 24 24" width="14" height="14" stroke="white" stroke-width="2" fill="none"><circle cx="12" cy="12" r="10"></circle><path d="M16.24 7.76l-2.12 6.36-6.36 2.12 2.12-6.36 6.36-2.12z"></path></svg>
+                        </div>
+                        <span>امتحان الملاحة</span>
+                    </div>
+                    <span class="c-percent">55%</span>
+                    <span class="c-total">14,321</span>
+                </div>
+                <div class="c-table-row">
+                    <div class="c-name">
+                        <div class="c-icon" style="background: #4a0a0a; border: 1px solid #8b0000;">
+                             <svg viewBox="0 0 24 24" width="14" height="14" stroke="#d75454" stroke-width="2" fill="none"><circle cx="12" cy="12" r="10"></circle><line x1="22" y1="12" x2="18" y2="12"></line><line x1="6" y1="12" x2="2" y2="12"></line><line x1="12" y1="6" x2="12" y2="2"></line><line x1="12" y1="22" x2="12" y2="18"></line></svg>
+                        </div>
+                        <span>امتحان الرماية</span>
+                    </div>
+                    <span class="c-percent">43%</span>
+                    <span class="c-total">11,843</span>
+                </div>
+                <div class="c-table-row">
+                    <div class="c-name">
+                        <div class="c-icon" style="background: linear-gradient(135deg, #d75454, #8b0000);">
+                            <svg viewBox="0 0 24 24" width="14" height="14" stroke="white" stroke-width="2" fill="none" class="css-i6dzq1"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><polyline points="2 12 12 17 22 12"></polyline><polyline points="2 17 12 22 22 17"></polyline></svg>
+                        </div>
+                        <span>امتحان الطيران</span>
+                    </div>
+                    <span class="c-percent">65%</span>
+                    <span class="c-total">17,143</span>
+                </div>
+                <div class="c-table-row">
+                    <div class="c-name">
+                        <div class="c-icon" style="background: #b11212;">
+                            <svg viewBox="0 0 24 24" width="14" height="14" stroke="white" stroke-width="2" fill="none"><circle cx="12" cy="12" r="10"></circle><path d="M16.24 7.76l-2.12 6.36-6.36 2.12 2.12-6.36 6.36-2.12z"></path></svg>
+                        </div>
+                        <span>امتحان الملاحة</span>
+                    </div>
+                    <span class="c-percent">55%</span>
+                    <span class="c-total">14,321</span>
+                </div>
+                <div class="c-table-row">
+                    <div class="c-name">
+                        <div class="c-icon" style="background: #4a0a0a; border: 1px solid #8b0000;">
+                             <svg viewBox="0 0 24 24" width="14" height="14" stroke="#d75454" stroke-width="2" fill="none"><circle cx="12" cy="12" r="10"></circle><line x1="22" y1="12" x2="18" y2="12"></line><line x1="6" y1="12" x2="2" y2="12"></line><line x1="12" y1="6" x2="12" y2="2"></line><line x1="12" y1="22" x2="12" y2="18"></line></svg>
+                        </div>
+                        <span>امتحان الرماية</span>
+                    </div>
+                    <span class="c-percent">43%</span>
+                    <span class="c-total">11,843</span>
+                </div>
+                <div class="c-table-row">
+                    <div class="c-name">
+                        <div class="c-icon" style="background: linear-gradient(135deg, #d75454, #8b0000);">
+                            <svg viewBox="0 0 24 24" width="14" height="14" stroke="white" stroke-width="2" fill="none" class="css-i6dzq1"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><polyline points="2 12 12 17 22 12"></polyline><polyline points="2 17 12 22 22 17"></polyline></svg>
+                        </div>
+                        <span>امتحان الطيران</span>
+                    </div>
+                    <span class="c-percent">65%</span>
+                    <span class="c-total">17,143</span>
+                </div>
+                <div class="c-table-row">
+                    <div class="c-name">
+                        <div class="c-icon" style="background: #b11212;">
+                            <svg viewBox="0 0 24 24" width="14" height="14" stroke="white" stroke-width="2" fill="none"><circle cx="12" cy="12" r="10"></circle><path d="M16.24 7.76l-2.12 6.36-6.36 2.12 2.12-6.36 6.36-2.12z"></path></svg>
+                        </div>
+                        <span>امتحان الملاحة</span>
+                    </div>
+                    <span class="c-percent">55%</span>
+                    <span class="c-total">14,321</span>
+                </div>
+                <div class="c-table-row">
+                    <div class="c-name">
+                        <div class="c-icon" style="background: #4a0a0a; border: 1px solid #8b0000;">
+                             <svg viewBox="0 0 24 24" width="14" height="14" stroke="#d75454" stroke-width="2" fill="none"><circle cx="12" cy="12" r="10"></circle><line x1="22" y1="12" x2="18" y2="12"></line><line x1="6" y1="12" x2="2" y2="12"></line><line x1="12" y1="6" x2="12" y2="2"></line><line x1="12" y1="22" x2="12" y2="18"></line></svg>
+                        </div>
+                        <span>امتحان الرماية</span>
+                    </div>
+                    <span class="c-percent">43%</span>
+                    <span class="c-total">11,843</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="~/js/Dashboard/Pages/dashboard.js" asp-append-version="true"></script>

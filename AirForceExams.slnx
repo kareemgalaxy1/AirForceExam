@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../AirForceExams.Application/AirForceExams.Application.csproj" Id="2e929150-49f0-44c4-9cff-222ece9b4001" />
+  <Project Path="../AirForceExams.Domain/AirForceExams.Domain.csproj" Id="763e49eb-e370-4cdf-88f7-d1dbf00ce13c" />
+  <Project Path="../AirForceExamsInfrastructure/AirForceExams.Infrastructure.csproj" Id="acfac81b-6798-4b26-84ef-2447694b1aed" />
+  <Project Path="AirForceExams.Web.csproj" />
+</Solution>

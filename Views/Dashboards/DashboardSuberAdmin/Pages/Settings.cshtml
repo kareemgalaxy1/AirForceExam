@@ -1,0 +1,145 @@
+@{
+    Layout = "~/Views/Dashboards/_Layout.cshtml";
+    ViewData["Title"] = "الاعدادات";
+    ViewData["CSS"] = "/css/Dashboard/Pages/settings.css";
+}
+
+<div class="settings-container" dir="rtl">
+    <div class="settings-header">
+        <h1 class="page-title">إعدادات النظام</h1>
+        <p class="text-muted">تخصيص إعدادات المنصة، المظهر، والتفضيلات العامة.</p>
+    </div>
+
+    <div class="settings-grid large-cards-grid">
+        <!-- Account Management Section -->
+        <div class="settings-section account-management-large">
+            <h3 class="section-title">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                إدارة الحسابات النشطة
+            </h3>
+            
+            <div class="accounts-large-grid">
+                <!-- Large Account Card 1 -->
+                <div class="account-card-large" data-name="Kareem Mohamed">
+                    <div class="card-status-indicator active"></div>
+                    <div class="account-header">
+                        <img src="/assets/Images/person.jpg" alt="Kareem" class="large-avatar">
+                        <div class="account-main-info">
+                            <h4 class="user-full-name">Kareem Mohamed</h4>
+                            <span class="user-role-badge">Super Admin</span>
+                        </div>
+                    </div>
+                    <div class="account-body">
+                        <div class="detail-row">
+                            <span class="detail-label">الرقم العسكري:</span>
+                            <span class="detail-val">12345678</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="detail-label">الوحدة:</span>
+                            <span class="detail-val">قيادة القوات الجوية</span>
+                        </div>
+                    </div>
+                    <div class="account-footer">
+                        <div class="status-control">
+                            <span class="status-label">حالة الحساب:</span>
+                            <div class="checkbox-wrapper">
+                                <input checked="" type="checkbox" class="check" id="acc1" />
+                                <label for="acc1" class="label">
+                                    <svg width="45" height="45" viewBox="0 0 95 95">
+                                        <rect x="30" y="20" width="50" height="50" stroke="black" fill="none"></rect>
+                                        <g transform="translate(0,-952.36222)">
+                                            <path d="m 56,963 c -102,122 6,9 7,9 17,-5 -66,69 -38,52 122,-77 -7,14 18,4 29,-11 45,-43 23,-4" stroke="#cc2323" stroke-width="3" fill="none" class="path1"></path>
+                                        </g>
+                                    </svg>
+                                </label>
+                            </div>
+                        </div>
+                        <button class="btn-manage-acc">إدارة</button>
+                    </div>
+                </div>
+
+                <!-- Large Account Card 2 -->
+                <div class="account-card-large" data-name="Ahmed Ali">
+                    <div class="card-status-indicator active"></div>
+                    <div class="account-header">
+                        <div class="large-avatar-placeholder" data-initials></div>
+                        <div class="account-main-info">
+                            <h4 class="user-full-name">Ahmed Ali</h4>
+                            <span class="user-role-badge">Admin</span>
+                        </div>
+                    </div>
+                    <div class="account-body">
+                        <div class="detail-row">
+                            <span class="detail-label">الرقم العسكري:</span>
+                            <span class="detail-val">87654321</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="detail-label">الوحدة:</span>
+                            <span class="detail-val">السرب 64</span>
+                        </div>
+                    </div>
+                    <div class="account-footer">
+                        <div class="status-control">
+                            <span class="status-label">حالة الحساب:</span>
+                            <div class="checkbox-wrapper">
+                                <input checked="" type="checkbox" class="check" id="acc2" />
+                                <label for="acc2" class="label">
+                                    <svg width="45" height="45" viewBox="0 0 95 95">
+                                        <rect x="30" y="20" width="50" height="50" stroke="black" fill="none"></rect>
+                                        <g transform="translate(0,-952.36222)">
+                                            <path d="m 56,963 c -102,122 6,9 7,9 17,-5 -66,69 -38,52 122,-77 -7,14 18,4 29,-11 45,-43 23,-4" stroke="#cc2323" stroke-width="3" fill="none" class="path1"></path>
+                                        </g>
+                                    </svg>
+                                </label>
+                            </div>
+                        </div>
+                        <button class="btn-manage-acc">إدارة</button>
+                    </div>
+                </div>
+
+                <!-- Large Account Card 3 -->
+                <div class="account-card-large" data-name="Mahmoud Farouk">
+                    <div class="card-status-indicator inactive"></div>
+                    <div class="account-header">
+                        <div class="large-avatar-placeholder" data-initials></div>
+                        <div class="account-main-info">
+                            <h4 class="user-full-name">Mahmoud Farouk</h4>
+                            <span class="user-role-badge">Editor</span>
+                        </div>
+                    </div>
+                    <div class="account-body">
+                        <div class="detail-row">
+                            <span class="detail-label">الرقم العسكري:</span>
+                            <span class="detail-val">11223344</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="detail-label">الوحدة:</span>
+                            <span class="detail-val">السرب 82</span>
+                        </div>
+                    </div>
+                    <div class="account-footer">
+                        <div class="status-control">
+                            <span class="status-label">حالة الحساب:</span>
+                            <div class="checkbox-wrapper">
+                                <input type="checkbox" class="check" id="acc3" />
+                                <label for="acc3" class="label">
+                                    <svg width="45" height="45" viewBox="0 0 95 95">
+                                        <rect x="30" y="20" width="50" height="50" stroke="black" fill="none"></rect>
+                                        <g transform="translate(0,-952.36222)">
+                                            <path d="m 56,963 c -102,122 6,9 7,9 17,-5 -66,69 -38,52 122,-77 -7,14 18,4 29,-11 45,-43 23,-4" stroke="#cc2323" stroke-width="3" fill="none" class="path1"></path>
+                                        </g>
+                                    </svg>
+                                </label>
+                            </div>
+                        </div>
+                        <button class="btn-manage-acc">إدارة</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    </div>
+</div>
+
+<script src="~/js/Dashboard/Pages/settings.js" asp-append-version="true"></script>

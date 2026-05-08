@@ -1,0 +1,20 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="~/css/Dashboard/public.css" />
+    <link rel="stylesheet" href="@ViewData["CSS"]" asp-append-version="true" />
+    <title>@ViewData["Title"]</title>
+</head>
+<body>
+    <partial name="~/Views/Dashboards/DashboardSuberAdmin/Shared/_Nav.cshtml" />
+    <main>
+        <partial name="~/Views/Dashboards/DashboardSuberAdmin/Shared/_SideBar.cshtml" />
+        <div class="page">
+            @RenderBody()
+        </div>
+    </main>
+    <script src="~/js/Dashboard/public.js" asp-append-version="true"></script>
+</body>
+</html>
